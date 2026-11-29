@@ -1,7 +1,7 @@
 {
   "name": "creative-ui",
   "private": true,
-  "description": "Thirty small, polished UI pieces, one a day.",
+  "description": "Small, polished UI pieces.",
   "scripts": {
     "serve": "python3 -m http.server 8000",
     "record": "node scripts/record.js",

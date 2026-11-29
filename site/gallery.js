@@ -1,11 +1,10 @@
-import { loadDays, tracksOf, pad, esc, reducedMotion, formatDate } from "./data.js";
+import { loadDays, pad, esc, reducedMotion, formatDate } from "./data.js";
 
 const $ = (id) => document.getElementById(id);
 const reduce = reducedMotion();
 
 const days = await loadDays("../");
 const built = days.filter((d) => d.built);
-const tracks = tracksOf(days);
 
 $("count-built").textContent = pad(built.length);
 $("count-unit").textContent = built.length === 1 ? "piece" : "pieces";
@@ -13,32 +12,17 @@ $("count-unit").textContent = built.length === 1 ? "piece" : "pieces";
 /* ---------- State (kept in the query string so a filtered view can be shared) ---------- */
 const params = new URLSearchParams(location.search);
 const state = {
-  track: tracks.includes(params.get("track")) ? params.get("track") : "All",
   desc: params.get("sort") === "desc",
 };
 
 function syncUrl() {
   const p = new URLSearchParams();
-  if (state.track !== "All") p.set("track", state.track);
   if (state.desc) p.set("sort", "desc");
   const q = p.toString();
   history.replaceState(null, "", `${location.pathname}${q ? `?${q}` : ""}${location.hash}`);
 }
 
 /* ---------- Toolbar ---------- */
-const chipList = ["All", ...tracks];
-$("chips").innerHTML = chipList
-  .map((t) => {
-    const n = t === "All" ? days.length : days.filter((d) => d.track === t).length;
-    return `<button class="chip" data-track="${esc(t)}" aria-pressed="false">${esc(t)}<sup>${n}</sup></button>`;
-  })
-  .join("");
-$("chips").addEventListener("click", (e) => {
-  const b = e.target.closest(".chip");
-  if (!b) return;
-  state.track = b.dataset.track;
-  update();
-});
 $("sort").addEventListener("click", () => { state.desc = !state.desc; update(); });
 
 /* ---------- Grid ---------- */
@@ -47,7 +31,7 @@ const pair = (d) => (d.twist ? `${esc(d.spark)} <i>×</i> ${esc(d.twist)}` : esc
 function cardHtml(d) {
   const info = `
     <div class="info">
-      <h2>${esc(d.title)}</h2><span class="trk">${esc(d.track)}</span>
+      <h2>${esc(d.title)}</h2>
       <p>${pair(d)}</p>
     </div>`;
   const vt = `--vt: card-${d.day}`;
@@ -63,7 +47,7 @@ function cardHtml(d) {
 }
 
 function visible() {
-  let list = days.filter((d) => state.track === "All" || d.track === state.track);
+  let list = days;
   if (state.desc) list = [...list].reverse();
   return list;
 }
@@ -89,7 +73,6 @@ function render() {
 }
 
 function update(first = false) {
-  for (const c of document.querySelectorAll(".chip")) c.setAttribute("aria-pressed", String(c.dataset.track === state.track));
   $("sort").textContent = state.desc ? "Newest first" : "Oldest first";
   $("sort").setAttribute("aria-label", `Sort order: ${state.desc ? "newest" : "oldest"} first`);
   if (!first) syncUrl();
@@ -116,7 +99,7 @@ function neighbours(d) {
 
 function fill(d) {
   current = d;
-  $("v-kicker").textContent = `${d.track} · ${formatDate(d.date)}`;
+  $("v-kicker").textContent = formatDate(d.date);
   $("v-num").textContent = pad(d.day);
   $("v-title").textContent = d.title;
   $("v-pair").innerHTML = pair(d);

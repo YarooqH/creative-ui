@@ -129,7 +129,7 @@ A scheduled cloud routine builds one piece a day with these steps. Follow them i
 
 1. **Sync.** `git checkout main && git pull`.
 2. **Pick the day.** Open `days.json` and take the lowest `day` whose `status` is `"planned"`. Its `spark`, `twist`, `build`, `technique` and `detail` fields are the brief. If the plan doc is reachable and its row for that day differs, the doc wins: update `days.json` to match.
-3. **Design it as an original.** Never copy the spark's reference. Combine it with the twist so the piece could not be mistaken for the reference, and pick a fresh palette and type treatment unless the brief calls for continuity. Remix days (7, 14, 21, 28) start from the earlier days' folders and reuse their code.
+3. **Design it as an original.** Never copy the spark's reference. Combine it with the twist so the piece could not be mistaken for the reference, and pick a fresh palette and type treatment unless the brief calls for continuity. A remix starts from the earlier pieces' folders and reuses their code.
 4. **Build `day-NN/`** with `index.html`, `style.css`, `main.js`:
    - Link `../shared/base.css` and include `<a class="cu-back" href="../gallery/">← All days</a>`.
    - Use `var(--font-sans)` / `var(--font-mono)` and the self-hosted fonts. Avoid runtime CDNs. For Three.js use an import map pointing `"three"` at `../shared/vendor/three/three.module.min.js`. Vendor any addon or library you need into `shared/vendor/` with its licence.
@@ -139,7 +139,8 @@ A scheduled cloud routine builds one piece a day with these steps. Follow them i
 5. **Check it.** Screenshot it with Playwright at 1600×1000 and 390×844, look at the screenshots, and fix anything that looks off. Check a mid-animation frame too.
 6. **Script the recording.** Write `day-NN/record.json` so the video shows the entrance and every interaction (8–15 s). Run `node scripts/record.js day-NN`, then look at a few frames of the MP4 (`ffmpeg -ss 4 -i day-NN/media/day-NN.mp4 -frames:v 1 /tmp/f.png`). Aim for an MP4 under 10 MB and a GIF under 8 MB. If the GIF is bigger, lower `gif.width` or `gif.fps`.
 7. **Update `days.json`.** Set the entry's `status` to `"built"`, `date` to today (YYYY-MM-DD), and `video`, `gif`, `poster` to its media paths. Add a row to the table in this README, with its live demo link (`https://yarooqh.github.io/creative-ui/day-NN/`). Run `npm run check` and fix anything it reports.
-8. **Commit and push.** One commit named `Day NN: <Title>`, pushed to `main` (or opened as a PR if the routine is set up for review). Name any branch after the work, e.g. `day-02-orbit-nav`. The Pages workflow redeploys the landing page and gallery on its own.
+8. **Share card and audit.** Run `node scripts/share.js day-NN` to cut the 1200×630 share image and write the Open Graph tags. Then run `node scripts/audit.js` (after `npm i --no-save axe-core` once): every page should load in under 2 s on a throttled connection with no serious accessibility issues.
+9. **Commit and push.** One commit named `Day NN: <Title>`, pushed to `main` (or opened as a PR if the routine is set up for review). Name any branch after the work, e.g. `day-02-orbit-nav`. The Pages workflow redeploys the landing page and gallery on its own.
 
 ## Credits
 

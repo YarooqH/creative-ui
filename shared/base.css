@@ -57,7 +57,7 @@ button { font: inherit; color: inherit; }
   text-transform: uppercase;
   text-decoration: none;
   color: inherit;
-  opacity: 0.55;
+  opacity: 0.8;
   transition: opacity 0.2s;
 }
 .cu-back:hover, .cu-back:focus-visible { opacity: 1; }
