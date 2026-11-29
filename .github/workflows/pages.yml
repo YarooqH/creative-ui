@@ -27,7 +27,8 @@ jobs:
       - name: Collect the static site
         run: |
           mkdir _site
-          cp -r index.html days.json .nojekyll gallery site shared _site/
+          cp -r index.html .nojekyll gallery site shared _site/
+          node -e 'const d=require("./days.json"); const days=d.days.filter(x=>x.status==="built").map(({track,...x})=>x); require("fs").writeFileSync("_site/days.json", JSON.stringify({days}, null, 2))'
           for d in day-*/; do cp -r "$d" _site/; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
