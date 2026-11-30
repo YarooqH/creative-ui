@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 31,
+      "folder": "day-31",
+      "title": "Monument Type",
+      "track": "Print",
+      "spark": "GabeTognon's Vermilion Monumentalism",
+      "twist": "A sundial",
+      "build": "Five vermilion letters, building-tall, standing on a travertine plaza; drag to move the sun and the word is read in their long plum shadows, with the hour shown like a sundial",
+      "technique": "Three.js extruded glyph outlines from Big Shoulders Display, a directional sun with soft shadow maps and a plum sky light that tints the shade",
+      "detail": "The plaza always faces the sun, so the stone stays bright at any hour and only the shadows change",
+      "status": "built",
+      "date": "2026-11-30",
+      "video": "day-31/media/day-31.mp4",
+      "gif": "day-31/media/day-31.gif",
+      "poster": "day-31/media/poster.jpg"
     }
   ]
 }
