@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 32,
+      "folder": "day-32",
+      "title": "ASCII Darkroom",
+      "track": "Transition",
+      "spark": "javiiarchive's asciilab",
+      "twist": "A darkroom contact sheet",
+      "build": "A contact sheet of six code-painted prints; opening one breaks it into glyphs that pour out of the small print, pile up bottom row first in the enlargement, then develop back into the photograph",
+      "technique": "Canvas 2D: a Departure Mono glyph atlas drawn per cell by brightness, with a hop-and-fall path for each glyph and a crossfade into the toned print",
+      "detail": "The brightest cells set in sulphur yellow, so the moon and the sun's road on the water glow while the rest is bone on slate",
+      "status": "built",
+      "date": "2026-12-01",
+      "video": "day-32/media/day-32.mp4",
+      "gif": "day-32/media/day-32.gif",
+      "poster": "day-32/media/poster.jpg"
     }
   ]
 }
