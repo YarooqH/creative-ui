@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 33,
+      "folder": "day-33",
+      "title": "One Stroke Settings",
+      "track": "Micro",
+      "spark": "oliverhamrin's One Stroke Dragon",
+      "twist": "A settings card",
+      "build": "A settings card where every switch, slider and checkbox is a single brush stroke in lacquer ink; drag slowly and the stroke presses thick, flick and it goes thin, and Gold leaf gilds everything that is switched on",
+      "technique": "Canvas 2D brush of a core plus nine bristles that run dry along the stroke, widths from pointer speed, and a time-warped reveal so thick parts draw slowly",
+      "detail": "Brush weight and Water change the brush itself, so every control on the card repaints heavier or wetter as you drag them",
+      "status": "built",
+      "date": "2026-12-02",
+      "video": "day-33/media/day-33.mp4",
+      "gif": "day-33/media/day-33.gif",
+      "poster": "day-33/media/poster.jpg"
     }
   ]
 }
