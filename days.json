@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 34,
+      "folder": "day-34",
+      "title": "Black-Figure Odyssey",
+      "track": "Scroll",
+      "spark": "alban_gz's Odyssey series",
+      "twist": "A painted amphora",
+      "build": "A pinned amphora that turns as you scroll, bringing six episodes of the Odyssey painted round its frieze to the front one at a time, each resting there with a one-line caption",
+      "technique": "Three.js LatheGeometry from an arc-length resampled profile, painted with a code-drawn black-figure texture and a roughness map so the glaze shines and the clay stays matte",
+      "detail": "The figures are black silhouettes with lines scratched back to the clay, the way black-figure painters incised them",
+      "status": "built",
+      "date": "2026-12-03",
+      "video": "day-34/media/day-34.mp4",
+      "gif": "day-34/media/day-34.gif",
+      "poster": "day-34/media/poster.jpg"
     }
   ]
 }

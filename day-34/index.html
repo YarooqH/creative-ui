@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 34 · Black-Figure Odyssey</title>
+  <meta name="description" content="A painted amphora turns as you scroll, bringing six episodes of the Odyssey round to the front of its frieze, each with a one-line caption.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Black-Figure Odyssey">
+  <meta property="og:description" content="A painted amphora turns as you scroll, bringing six episodes of the Odyssey round to the front of its frieze, each with a one-line caption.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-34/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-34/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{ "imports": { "three": "../shared/vendor/three/three.module.min.js" } }</script>
+</head>
+<body>
+  <div class="track" id="track">
+    <div class="stage">
+      <canvas id="vase" aria-hidden="true"></canvas>
+      <header class="title">
+        <h1>The Long Way Home</h1>
+        <p>Six episodes painted round one amphora. Scroll to turn it.</p>
+      </header>
+      <ol class="episodes" id="episodes" aria-label="Episodes">
+        <li><span class="num">I</span><h2>Polyphemus</h2><p>In the cave, the one eye closes over the wine.</p></li>
+        <li><span class="num">II</span><h2>Aeolus</h2><p>A bag of winds, and a crew too curious to leave it tied.</p></li>
+        <li><span class="num">III</span><h2>Circe</h2><p>Her guests sit down as men and stand up as swine.</p></li>
+        <li><span class="num">IV</span><h2>The Sirens</h2><p>Tied to the mast, he hears every word and steers by none.</p></li>
+        <li><span class="num">V</span><h2>Scylla</h2><p>Six heads above, a whirlpool below, one narrow way through.</p></li>
+        <li><span class="num">VI</span><h2>Ithaca</h2><p>Twelve axes in a row, and one bow only he can string.</p></li>
+      </ol>
+    </div>
+  </div>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
