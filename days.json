@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 35,
+      "folder": "day-35",
+      "title": "Wandering Doors",
+      "track": "3D",
+      "spark": "piotrbinkowski's Dreaming is a form of wandering",
+      "twist": "Doorways between skies",
+      "build": "A plain of sage fog scattered with coral doorframes; the cursor's height sets your pace and its side steers, and every door on the path shows the sky beyond it and swaps the whole sky, fog and light when you step through",
+      "technique": "Three.js with a shader sky dome, fog and ground that blend between palettes, portal planes showing the next sky, and doors recycled ahead of you so the walk never ends",
+      "detail": "Each door you pass leaves a one-line dream fragment, and the page text turns pale when a night sky comes in",
+      "status": "built",
+      "date": "2026-12-04",
+      "video": "day-35/media/day-35.mp4",
+      "gif": "day-35/media/day-35.gif",
+      "poster": "day-35/media/poster.jpg"
     }
   ]
 }
