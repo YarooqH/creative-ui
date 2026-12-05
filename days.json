@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 36,
+      "folder": "day-36",
+      "title": "Dream Path",
+      "track": "Remix",
+      "spark": "One Stroke Settings and Wandering Doors",
+      "twist": "A painted line becomes the dream walk",
+      "build": "Paint one brush stroke across a moonlit fog plain; a small wanderer with a lamp walks it, raising a persimmon door wherever the line paused and opening each one onto a new night sky",
+      "technique": "Day 33's speed-weighted brush painted into a ground texture in Three.js, Day 35's blended shader sky, doors placed at the stroke's widest swells",
+      "detail": "Older strokes fade to a faint moon-cream ghost when you paint a new one",
+      "status": "built",
+      "date": "2026-12-05",
+      "video": "day-36/media/day-36.mp4",
+      "gif": "day-36/media/day-36.gif",
+      "poster": "day-36/media/poster.jpg"
     }
   ]
 }
