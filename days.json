@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 37,
+      "folder": "day-37",
+      "title": "Frontier Bill",
+      "track": "Type",
+      "spark": "alban_gz's Far West series",
+      "twist": "A wood-type bill for a product launch",
+      "build": "A launch bill for a desk lamp set in wood type, every line stretched or squeezed to fill the measure; running the cursor over a line sends the press roller across it for a fresh impression",
+      "technique": "Canvas 2D impressions: a key forme and a second forme out of register, multiplied onto the paper, with a generated wood-grain block lifting ink at a random offset each pull",
+      "detail": "Reprint pulls the whole bill again top to bottom; Clean pulls it back into register",
+      "status": "built",
+      "date": "2026-12-06",
+      "video": "day-37/media/day-37.mp4",
+      "gif": "day-37/media/day-37.gif",
+      "poster": "day-37/media/poster.jpg"
     }
   ]
 }
