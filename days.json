@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 38,
+      "folder": "day-38",
+      "title": "Eraser Wipe",
+      "track": "Motion",
+      "spark": "AleRVG's pencil drawing video",
+      "twist": "Wireframes rubbed out to reveal the finished page",
+      "build": "Each page of a small pencil shop starts as a pencil wireframe drawn from its real layout; drag to rub the sketch out and uncover the finished page in colour, while eraser crumbs fall to the edge of the sheet and roll off",
+      "technique": "Sketch strokes generated from the page's own element boxes and drawn on a canvas in order, erased with destination-out; crumbs are a small physics simulation on a full-screen canvas",
+      "detail": "Once most of the sketch is gone the rest fades away; Next page sketches the next layout",
+      "status": "built",
+      "date": "2026-12-07",
+      "video": "day-38/media/day-38.mp4",
+      "gif": "day-38/media/day-38.gif",
+      "poster": "day-38/media/poster.jpg"
     }
   ]
 }
