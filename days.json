@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 39,
+      "folder": "day-39",
+      "title": "Living Empty States",
+      "track": "Motion",
+      "spark": "JSummersMuir's you can just animate things",
+      "twist": "Empty states that notice you",
+      "build": "Three empty states (no messages, no results, offline), each a tiny looping scene whose character turns to look when the cursor comes near: a paper plane circles the cursor, a magnifier follows it, and an unplugged cable reaches for it",
+      "technique": "Canvas 2D scenes in a shared unit space with spring-followed characters, blinking eyes that track the pointer, and a verlet rope for the cable",
+      "detail": "Each button plays out its scene: the plane lands in the mailbox, the tiles shrug, the plug sparks just short of the socket",
+      "status": "built",
+      "date": "2026-12-08",
+      "video": "day-39/media/day-39.mp4",
+      "gif": "day-39/media/day-39.gif",
+      "poster": "day-39/media/poster.jpg"
     }
   ]
 }

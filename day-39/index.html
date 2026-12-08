@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 39 · Living Empty States</title>
+  <meta name="description" content="Three empty states, no messages, no results and offline, each a tiny looping scene that turns to look when the cursor comes near.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Living Empty States">
+  <meta property="og:description" content="Three empty states, no messages, no results and offline, each a tiny looping scene that turns to look when the cursor comes near.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-39/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-39/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="intro">
+      <h1>Living Empty States</h1>
+      <p>Nothing to show yet, but something is still going on. Move closer.</p>
+    </header>
+    <div class="grid">
+      <article class="state" data-scene="inbox">
+        <canvas aria-hidden="true"></canvas>
+        <h2>No messages</h2>
+        <p class="note">The mailbox is waiting.</p>
+        <button type="button">Compose</button>
+      </article>
+      <article class="state" data-scene="search">
+        <canvas aria-hidden="true"></canvas>
+        <h2>No results</h2>
+        <p class="note">Nothing matched “blue tangerines”.</p>
+        <button type="button">Clear search</button>
+      </article>
+      <article class="state" data-scene="offline">
+        <canvas aria-hidden="true"></canvas>
+        <h2>You’re offline</h2>
+        <p class="note">The cloud lost its plug.</p>
+        <button type="button">Retry</button>
+      </article>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
