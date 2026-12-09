@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 40,
+      "folder": "day-40",
+      "title": "Metamorphosis",
+      "track": "Scroll",
+      "spark": "itssssDean's Life of a butterfly",
+      "twist": "One outline that grows up as you scroll",
+      "build": "A scroll story of a monarch: a single outline grows from a ribbed egg on a milkweed leaf to a crawling caterpillar, a chrysalis hanging from the leaf, and a flapping butterfly, while the page colour moves from cream through milkweed green to deep green",
+      "technique": "Every stage is a star-shaped outline sampled at the same 200 angles, so stages blend point by point into one SVG path; stripes, beads and veins are clipped to that path and fade with their stage",
+      "detail": "Each stage keeps moving when you stop: the egg breathes, the caterpillar's hump travels, the chrysalis sways, the wings beat",
+      "status": "built",
+      "date": "2026-12-09",
+      "video": "day-40/media/day-40.mp4",
+      "gif": "day-40/media/day-40.gif",
+      "poster": "day-40/media/poster.jpg"
     }
   ]
 }

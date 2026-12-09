@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 40 · Metamorphosis</title>
+  <meta name="description" content="A scroll story of a monarch: one shape on the page grows from egg to caterpillar to chrysalis to butterfly, and the page colour changes with it.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Metamorphosis">
+  <meta property="og:description" content="A scroll story of a monarch: one shape on the page grows from egg to caterpillar to chrysalis to butterfly, and the page colour changes with it.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-40/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-40/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="story">
+    <div class="figure" aria-hidden="true">
+      <svg id="art" viewBox="0 0 400 400">
+        <defs><clipPath id="body-clip"><path id="clip-path"/></clipPath></defs>
+        <g id="leaf"><path id="leaf-shape"/><path id="leaf-vein" fill="none"/></g>
+        <path id="silk" fill="none"/>
+        <g id="creature">
+          <path id="shape"/>
+          <g clip-path="url(#body-clip)">
+            <g id="stripes"></g>
+            <g id="ridges"></g>
+            <g id="veins"></g>
+          </g>
+          <path id="rim" fill="none"/>
+          <g id="dots"></g>
+          <g id="details"></g>
+        </g>
+      </svg>
+    </div>
+    <div class="steps">
+      <section class="step">
+        <h1>Metamorphosis</h1>
+        <p class="when">Day one</p>
+        <h2>An egg the size of a pinhead</h2>
+        <p>Laid alone on the underside of a milkweed leaf, ribbed like a tiny lantern. It hatches in about four days.</p>
+      </section>
+      <section class="step">
+        <p class="when">Two weeks</p>
+        <h2>The caterpillar only eats</h2>
+        <p>Milkweed, and nothing else. It sheds its skin five times and grows about two thousand times heavier.</p>
+      </section>
+      <section class="step">
+        <p class="when">Ten days</p>
+        <h2>A green case with a gold seam</h2>
+        <p>Hanging from a silk pad, the chrysalis looks still. Inside, nearly everything is taken apart and rebuilt.</p>
+      </section>
+      <section class="step">
+        <p class="when">Then</p>
+        <h2>Orange, and off</h2>
+        <p>The wings unfold, dry for an hour, and start to beat. Some of these will fly thousands of kilometres south.</p>
+      </section>
+    </div>
+  </div>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
