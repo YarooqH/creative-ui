@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 41,
+      "folder": "day-41",
+      "title": "Pull-Chain Dark Mode",
+      "track": "3D",
+      "spark": "unseenai's Dark mode",
+      "twist": "A pendant lamp's pull chain is the theme toggle",
+      "build": "A dark settings page under a hanging Three.js lamp whose pool of light shows the light theme underneath; tug the bead chain and the lamp swings while the light floods the whole page, tug again and it shrinks back to the pool",
+      "technique": "The page is rendered twice, dark and light, with the light copy masked to a radial pool that follows the lamp's swing; the lamp is Three.js in screen-pixel units and the chain is a verlet rope you can grab",
+      "detail": "The chain also works from the keyboard, and the toggles stay in sync across both copies",
+      "status": "built",
+      "date": "2026-12-10",
+      "video": "day-41/media/day-41.mp4",
+      "gif": "day-41/media/day-41.gif",
+      "poster": "day-41/media/poster.jpg"
     }
   ]
 }

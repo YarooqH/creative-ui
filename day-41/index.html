@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 41 · Pull-Chain Dark Mode</title>
+  <meta name="description" content="A desk lamp hangs over a settings page. Its pool of light shows the light theme underneath, and tugging the pull chain floods the whole page with it.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pull-Chain Dark Mode">
+  <meta property="og:description" content="A desk lamp hangs over a settings page. Its pool of light shows the light theme underneath, and tugging the pull chain floods the whole page with it.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-41/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-41/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{ "imports": { "three": "../shared/vendor/three/three.module.min.js" } }</script>
+</head>
+<body>
+  <div class="layer dark" id="dark"></div>
+  <div class="layer light" id="light" aria-hidden="true"></div>
+  <canvas id="lamp" aria-hidden="true"></canvas>
+  <button type="button" id="pull" aria-label="Pull the lamp chain to switch theme" aria-pressed="false"></button>
+  <a class="cu-back" href="../gallery/">All days</a>
+
+  <template id="ui">
+    <main class="ui">
+      <header class="top">
+        <p class="kicker">Settings</p>
+        <h1>Pull-Chain Dark Mode</h1>
+        <p class="lede">Tug the chain to switch the light on.</p>
+      </header>
+      <div class="cards">
+        <section class="card theme">
+          <h2>Appearance</h2>
+          <p class="big"><span class="mode-dark">Dark</span><span class="mode-light">Light</span></p>
+          <p class="mono">theme follows the lamp</p>
+        </section>
+        <section class="card">
+          <h2>Notifications</h2>
+          <ul class="toggles">
+            <li><span>Mentions</span><button type="button" class="switch on" data-k="a" aria-pressed="true"><i></i><b class="sr">Mentions</b></button></li>
+            <li><span>Weekly digest</span><button type="button" class="switch" data-k="b" aria-pressed="false"><i></i><b class="sr">Weekly digest</b></button></li>
+            <li><span>Sounds</span><button type="button" class="switch on" data-k="c" aria-pressed="true"><i></i><b class="sr">Sounds</b></button></li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Storage</h2>
+          <p class="big">38.4 <small>of 64 GB</small></p>
+          <div class="meter"><i style="width:60%"></i></div>
+          <p class="mono">photos 21.0 · audio 9.2 · other 8.2</p>
+        </section>
+        <section class="card wide">
+          <h2>Recent activity</h2>
+          <ol class="log mono">
+            <li><time>21:14</time> Synced 42 files to the studio drive</li>
+            <li><time>20:58</time> Exported “Night walk” as WAV</li>
+            <li><time>19:30</time> Renamed folder to Archive 2026</li>
+          </ol>
+        </section>
+      </div>
+    </main>
+  </template>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
