@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 42,
+      "folder": "day-42",
+      "title": "Erase the Dark",
+      "track": "Remix",
+      "spark": "Eraser Wipe and Pull-Chain Dark Mode",
+      "twist": "Rub out the dark to find the light switch",
+      "build": "A dark room sketched faintly in pencil on charcoal; rubbing erases the darkness to show the room in chalk, and once enough is cleared the lamp's bead chain drops down. Tug it and the room floods with amber light",
+      "technique": "Eraser Wipe's hand-drawn strokes and two-pass rubber erase a charcoal canvas over a chalk room, with chalk dust instead of crumbs; Pull-Chain Dark Mode's verlet chain switches between a lamp-off and lamp-on render of the same strokes",
+      "detail": "The chain only appears after about a third of the dark is gone, and it also works from the keyboard",
+      "status": "built",
+      "date": "2026-12-11",
+      "video": "day-42/media/day-42.mp4",
+      "gif": "day-42/media/day-42.gif",
+      "poster": "day-42/media/poster.jpg"
     }
   ]
 }
