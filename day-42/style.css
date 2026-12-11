@@ -1,0 +1,39 @@
+@font-face { font-family: "Gilda Display"; src: url("./fonts/gilda-display-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Martian Mono"; src: url("./fonts/martian-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Martian Mono"; src: url("./fonts/martian-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+
+/* Charcoal, chalk, lamp amber. */
+:root {
+  --charcoal: #151514;
+  --chalk: #ece8de;
+  --chalk-2: #bdb8ad;
+  --amber: #f2a93b;
+  --display: "Gilda Display", Georgia, serif;
+  --mono: "Martian Mono", ui-monospace, monospace;
+}
+html, body { height: 100%; overflow: hidden; background: var(--charcoal); }
+body { margin: 0; color: var(--chalk); font-family: var(--mono); }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; max-width: none; }
+#room, #fx { pointer-events: none; }
+#fx { z-index: 3; }
+#dark { z-index: 2; cursor: crosshair; touch-action: none; transition: opacity 1.4s ease; }
+#dark.gone { opacity: 0; pointer-events: none; }
+
+.intro { position: fixed; z-index: 4; left: clamp(16px, 4vw, 56px); top: clamp(20px, 5vh, 52px); max-width: 24rem; pointer-events: none; text-shadow: 0 1px 12px rgb(0 0 0 / 0.6); }
+h1 { margin: 0; font: 400 clamp(40px, 5vw, 72px)/1 var(--display); }
+.intro p { margin: 14px 0 18px; font-size: 13px; line-height: 1.7; color: var(--chalk-2); }
+#reset {
+  pointer-events: auto; border: 0; border-radius: 999px; padding: 11px 20px;
+  font: 500 13px/1 var(--mono); background: rgb(236 232 222 / 0.14); color: var(--chalk);
+  cursor: pointer; transition: background 0.2s, transform 0.15s; text-shadow: none;
+}
+#reset:hover { background: rgb(236 232 222 / 0.24); }
+#reset:active { transform: scale(0.96); }
+#reset:focus-visible, #pull:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+#pull {
+  position: fixed; left: 0; top: 0; z-index: 5;
+  width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 0;
+  border: 0; border-radius: 50%; background: transparent; cursor: grab; touch-action: none;
+}
+html.lit .intro p { color: #e6dcc4; }
+.cu-back { z-index: 6; color: var(--chalk-2); }

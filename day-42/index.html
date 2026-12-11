@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 42 · Erase the Dark</title>
+  <meta name="description" content="A dark room sketched in pencil. Rub the darkness away to find the room, and once enough is cleared a lamp's pull chain drops down to switch the light on.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Erase the Dark">
+  <meta property="og:description" content="A dark room sketched in pencil. Rub the darkness away to find the room, and once enough is cleared a lamp's pull chain drops down to switch the light on.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-42/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-42/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="room" aria-hidden="true"></canvas>
+  <canvas id="dark" aria-label="A dark room. Drag to rub the darkness away."></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header class="intro">
+    <h1>Erase the Dark</h1>
+    <p id="hint">The lamp is off. Rub the dark away until you find the chain.</p>
+    <button type="button" id="reset">Darken</button>
+  </header>
+  <button type="button" id="pull" aria-label="Pull the lamp chain" aria-pressed="false" hidden></button>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
