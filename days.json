@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 43,
+      "folder": "day-43",
+      "title": "Bakery Brand Sheet",
+      "track": "Layout",
+      "spark": "drapzdesigns' Coolest brand designs",
+      "twist": "A brand that changes with the seasons",
+      "build": "A one-page identity sheet for a made-up bakery, Proof & Crumb: mark, colours, type, packaging, pattern and the counter special. Picking a season sweeps its accent across the page and rebrands the whole sheet",
+      "technique": "Bento grid with CSS custom properties per season; the mark, bread bag and pattern tile are SVG built from one seasonal motif (blossom, apricot, leaf, snowflake), and the pattern is an SVG data URI background",
+      "detail": "Each season brings its own tagline, swatch name and counter special, and text on the accent flips colour where the contrast needs it",
+      "status": "built",
+      "date": "2026-12-12",
+      "video": "day-43/media/day-43.mp4",
+      "gif": "day-43/media/day-43.gif",
+      "poster": "day-43/media/poster.jpg"
     }
   ]
 }

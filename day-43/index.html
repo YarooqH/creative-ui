@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 43 · Bakery Brand Sheet</title>
+  <meta name="description" content="A one-page identity sheet for a made-up bakery: mark, colours, type, pattern and packaging. Pick a season and the whole sheet rebrands live.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bakery Brand Sheet">
+  <meta property="og:description" content="A one-page identity sheet for a made-up bakery: mark, colours, type, pattern and packaging. Pick a season and the whole sheet rebrands live.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-43/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-43/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-season="spring">
+  <div class="sweep" aria-hidden="true"></div>
+  <main class="sheet">
+    <header class="head">
+      <div>
+        <p class="eyebrow">Brand sheet</p>
+        <h1>Proof &amp; Crumb</h1>
+        <p class="tag" id="tag"></p>
+      </div>
+      <div class="seasons" role="group" aria-label="Season">
+        <button type="button" data-s="spring" aria-pressed="true">Spring</button>
+        <button type="button" data-s="summer" aria-pressed="false">Summer</button>
+        <button type="button" data-s="autumn" aria-pressed="false">Autumn</button>
+        <button type="button" data-s="winter" aria-pressed="false">Winter</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="tile mark-tile">
+        <h2>Mark</h2>
+        <svg id="mark" class="swap" viewBox="0 0 240 240" role="img" aria-label="The bakery mark: a scored round loaf with a seasonal sprig"></svg>
+        <p class="word">PROOF &amp; CRUMB</p>
+      </section>
+
+      <section class="tile colours">
+        <h2>Colour</h2>
+        <div class="swatches">
+          <div class="sw flour"><b>Flour</b><span>#F6F1E7</span></div>
+          <div class="sw rye"><b>Rye</b><span>#4A2F1B</span></div>
+          <div class="sw accent swap"><b id="acc-name"></b><span id="acc-hex"></span></div>
+        </div>
+      </section>
+
+      <section class="tile type">
+        <h2>Type</h2>
+        <p class="aa">Aa</p>
+        <p class="spec"><b>Bowlby One</b> for signs and stickers</p>
+        <p class="aa2">Aa</p>
+        <p class="spec"><b>Atkinson Hyperlegible</b> for menus and labels</p>
+      </section>
+
+      <section class="tile pack">
+        <h2>Packaging</h2>
+        <svg id="bag" class="swap" viewBox="0 0 320 300" role="img" aria-label="A paper bread bag with a seasonal pattern band and a round sticker"></svg>
+      </section>
+
+      <section class="tile pattern">
+        <h2>Pattern</h2>
+        <div class="tilebox swap" id="pattern"></div>
+      </section>
+
+      <section class="tile special">
+        <h2>On the counter</h2>
+        <p class="item swap" id="item"></p>
+        <p class="desc" id="desc"></p>
+        <p class="price" id="price"></p>
+      </section>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
