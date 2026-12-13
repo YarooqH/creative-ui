@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 44,
+      "folder": "day-44",
+      "title": "Wallpaper Melt",
+      "track": "Type",
+      "spark": "2edgesth's iPhone wallpaper set",
+      "twist": "Wallpapers that melt like warm wax",
+      "build": "A phone lock screen with four painted wallpapers. Pulling the clock down softens the current one, which sags and drips away as the next one pours in, and the clock reflows to a new width and weight",
+      "technique": "One WebGL fragment shader paints all four wallpapers and the melt: a wavy front plus rounded per-column drips, a stretched slide of the old image, and a glossy lip with a shadow under it. The clock runs on Anybody's width and weight axes, fitted to the phone width for each wallpaper",
+      "detail": "A short pull springs back, the clock sags like wax while you drag, and its ink and the hint chip switch colour to stay readable on each wallpaper",
+      "status": "built",
+      "date": "2026-12-13",
+      "video": "day-44/media/day-44.mp4",
+      "gif": "day-44/media/day-44.gif",
+      "poster": "day-44/media/poster.jpg"
     }
   ]
 }
