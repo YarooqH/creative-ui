@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 45,
+      "folder": "day-45",
+      "title": "Press Studies",
+      "track": "Motion",
+      "spark": "johncodunayo's motion design prompts",
+      "twist": "Six buttons, six physical materials",
+      "build": "A grid of six buttons, each with its own physical press: a jelly that squashes and wobbles, a magnet that leans toward you with iron filings tracing its field, a coin that drops edge-on into a slot, a rubber stamp that leaves grainy impressions as the pad dries, a zipper that opens tooth by tooth, and a match that is struck, sparks and burns down",
+      "technique": "One rAF loop drives a squash spring, a dipole field drawn as canvas filings, Web Animations for the coin and stamp, per-tooth transforms behind the zipper pull, and canvas particles for sparks, flame and smoke",
+      "detail": "Stamp impressions get thinner with each press until the pad is re-inked, and the match head path is measured through its real transform so it scrapes along the striker",
+      "status": "built",
+      "date": "2026-12-14",
+      "video": "day-45/media/day-45.mp4",
+      "gif": "day-45/media/day-45.gif",
+      "poster": "day-45/media/poster.jpg"
     }
   ]
 }
