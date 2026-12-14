@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 45 · Press Studies</title>
+  <meta name="description" content="Six buttons, each with its own physical press: jelly, magnet, coin drop, rubber stamp, zipper and a struck match.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Press Studies">
+  <meta property="og:description" content="Six buttons, each with its own physical press: jelly, magnet, coin drop, rubber stamp, zipper and a struck match.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-45/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-45/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>Press Studies</h1>
+      <p>Six buttons, six materials. Each one gives way in its own way when you press it.</p>
+    </header>
+
+    <div class="grid">
+      <section class="card" id="c-jelly">
+        <div class="stage"><button class="btn jelly" id="jelly" type="button">Jelly</button></div>
+        <p class="cap"><b>Jelly</b> Squash, then wobble back</p>
+      </section>
+
+      <section class="card" id="c-magnet">
+        <canvas class="fx" id="filings" aria-hidden="true"></canvas>
+        <div class="stage"><button class="btn magnet" id="magnet" type="button">Magnet</button></div>
+        <p class="cap"><b>Magnet</b> Leans toward you, filings follow</p>
+      </section>
+
+      <section class="card" id="c-coin">
+        <div class="stage">
+          <div class="coin" id="coin" aria-hidden="true"><span>1</span></div>
+          <button class="btn slot" id="slot" type="button"><i aria-hidden="true"></i><span>Pay</span></button>
+        </div>
+        <p class="cap"><b>Coin drop</b> <span id="coins">Nothing in yet</span></p>
+      </section>
+
+      <section class="card" id="c-stamp">
+        <div class="paper"><canvas id="ink" aria-hidden="true"></canvas></div>
+        <div class="stamper" id="stamper" aria-hidden="true"><div class="knob"></div><div class="neck"></div><div class="rubber"></div></div>
+        <div class="stage low"><button class="btn stamp" id="stamp" type="button">Stamp</button></div>
+        <p class="cap"><b>Rubber stamp</b> <span id="inkLeft">Full ink pad</span></p>
+      </section>
+
+      <section class="card" id="c-zip">
+        <div class="stage">
+          <button class="zip" id="zip" type="button" aria-label="Unzip" aria-pressed="false">
+            <span class="lining" aria-hidden="true">Open</span>
+            <span class="row top" id="zTop" aria-hidden="true"></span>
+            <span class="row bot" id="zBot" aria-hidden="true"></span>
+            <span class="pull" id="zPull" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="cap"><b>Zipper</b> Tooth by tooth</p>
+      </section>
+
+      <section class="card" id="c-match">
+        <canvas class="fx" id="flame" aria-hidden="true"></canvas>
+        <div class="match" id="match" aria-hidden="true"><div class="stick" id="stick"></div><div class="head-m" id="mhead"></div></div>
+        <div class="stage low"><button class="btn box" id="strike" type="button"><span>Strike</span><i aria-hidden="true"></i></button></div>
+        <p class="cap"><b>Struck match</b> Scrape, spark, burn</p>
+      </section>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>
