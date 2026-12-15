@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 46 · How a Zipper Works</title>
+  <meta name="description" content="A scroll explainer with a pinned diagram: the teeth of a zipper lock together one by one as you scroll, with notes on the slider, the teeth and the stops.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How a Zipper Works">
+  <meta property="og:description" content="A scroll explainer with a pinned diagram: the teeth of a zipper lock together one by one as you scroll, with notes on the slider, the teeth and the stops.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-46/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-46/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="layout">
+    <div class="figure" aria-hidden="true">
+      <svg id="dia" viewBox="0 0 400 820" preserveAspectRatio="xMidYMid meet">
+        <g id="tapes"></g>
+        <g id="teeth"></g>
+        <g id="stops"></g>
+        <g id="slider"></g>
+        <g id="leaders"></g>
+        <g id="inset"></g>
+      </svg>
+      <div class="labels" id="labels"></div>
+    </div>
+
+    <article class="story">
+      <section class="step intro" data-step="0">
+        <p class="kicker">An explainer</p>
+        <h1>How a Zipper Works</h1>
+        <p class="lede">Two rows of teeth, a little metal wedge, and no moving parts besides the one you pull. Scroll to close it.</p>
+      </section>
+
+      <section class="step" data-step="1">
+        <h2>Two strips of tape</h2>
+        <p>Each half of a zipper is a woven tape. Along its inner edge sits a row of teeth, clamped on at an even pitch. The two rows are offset by half a tooth, so that when they meet, every tooth on one side lands between two on the other.</p>
+      </section>
+
+      <section class="step" data-step="2">
+        <h2>Every tooth is a little cup</h2>
+        <p>Look at one tooth closely. There is a bump on its top face and a hollow underneath. The bump of each tooth is shaped to sit in the hollow of the tooth above it, from the other side.</p>
+      </section>
+
+      <section class="step" data-step="3">
+        <h2>The slider does the work</h2>
+        <p>The slider is a channel shaped like a Y. Pull it up and the two open rows enter the arms of the Y, get squeezed toward each other at an angle, and leave the bottom as one locked chain.</p>
+      </section>
+
+      <section class="step" data-step="4">
+        <h2>Tooth by tooth</h2>
+        <p>The angle matters. Coming in tilted, each bump can slip over the edge of the tooth below and drop into its hollow. Straightened out again, the teeth can't pull apart sideways. Only bending them back to the same angle will release them.</p>
+      </section>
+
+      <section class="step" data-step="5">
+        <h2>Stops at both ends</h2>
+        <p>Small clamps at the top keep the slider from running off the tape. At the bottom, a single stop holds both rows together, so the chain always has somewhere to start.</p>
+      </section>
+
+      <section class="step" data-step="6">
+        <h2>Running it backwards</h2>
+        <p>Pull down and a small wedge inside the slider, between the arms of the Y, pushes the chain apart. The teeth tip back to the angle they came in at, and each one lets go of the next.</p>
+      </section>
+
+      <section class="step outro" data-step="7">
+        <h2>A long road to a short pull</h2>
+        <p>Whitcomb Judson showed a hook-and-eye “clasp locker” in 1893. It jammed and sprang open. Gideon Sundback’s 1913 design, with nesting teeth like these, is the one that worked. The name came later, from a brand of rubber boots that closed with one.</p>
+      </section>
+    </article>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>

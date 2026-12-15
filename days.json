@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 46,
+      "folder": "day-46",
+      "title": "How a Zipper Works",
+      "track": "Scroll",
+      "spark": "JakeFromHeyGen's explainer skill (the history of zippers)",
+      "twist": "A pinned diagram that zips itself closed as you read",
+      "build": "A scroll explainer beside a pinned zipper diagram. As you scroll, the slider climbs and the two rows lock together tooth by tooth, with callouts on the tape, a single tooth, the slider, the pull tab, the stops and the wedge, then the story runs it backwards",
+      "technique": "An SVG zipper rebuilt every frame from one function of slider height: the tapes splay into a Y with an exponential curve, each tooth is placed and tilted along it, and the slider height is keyframed against scroll progress through the steps. A close-up inset shows the teeth sliding in and nesting one after another",
+      "detail": "Callout labels are HTML placed through the SVG's screen matrix, so they stay crisp and line up at any size",
+      "status": "built",
+      "date": "2026-12-15",
+      "video": "day-46/media/day-46.mp4",
+      "gif": "day-46/media/day-46.gif",
+      "poster": "day-46/media/poster.jpg"
     }
   ]
 }
