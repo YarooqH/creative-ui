@@ -34,6 +34,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 26 | [Sound Terrain](day-26/) | [Open](https://yarooqh.github.io/creative-ui/day-26/) | Procedural terrain × a music visualiser |
 | 27 | [Eclipse Clock](day-27/) | [Open](https://yarooqh.github.io/creative-ui/day-27/) | A Three.js black hole × a clock |
 | 28 | [Spell Sky](day-28/) | [Open](https://yarooqh.github.io/creative-ui/day-28/) | Spellbook Palette and Eclipse Clock × spells that change the sky |
+| 46 | [How a Zipper Works](day-46/) | [Open](https://yarooqh.github.io/creative-ui/day-46/) | A history explainer × a diagram that zips as you scroll |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 

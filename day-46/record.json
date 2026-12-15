@@ -1,0 +1,19 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 22.5,
+  "fps": 30,
+  "time": "2026-12-15T09:00:00",
+  "poster": 11.0,
+  "cursor": false,
+  "gif": { "width": 560, "fps": 15, "colors": 128 },
+  "actions": [
+    { "at": 1.5, "scroll": 960, "over": 1.5 },
+    { "at": 4.2, "scroll": 1880, "over": 1.3 },
+    { "at": 6.8, "scroll": 2500, "over": 1.2 },
+    { "at": 8.0, "scroll": 4100, "over": 5.0 },
+    { "at": 13.5, "scroll": 4640, "over": 1.2 },
+    { "at": 16.0, "scroll": 5560, "over": 2.0 },
+    { "at": 19.0, "scroll": 6620, "over": 1.6 }
+  ]
+}
