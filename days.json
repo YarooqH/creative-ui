@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 47,
+      "folder": "day-47",
+      "title": "Hillside Door",
+      "track": "3D",
+      "spark": "sergeantsref's round door post",
+      "twist": "A door you open by turning its knob, onto a menu",
+      "build": "A round green door set in a grassy knoll for a made-up kitchen, Under the Knoll. Drag around the brass knob to turn it; past the latch the door swings out on its hinge, the camera steps up to the doorway, and a warm-lit menu fades up inside",
+      "technique": "Three.js scene built from primitives: a lumpy vertex-coloured ellipsoid hill, instanced grass tufts and flowers placed on its surface normal, a hinged cylinder door with a canvas plank texture, and a warm point light that rises as it opens. HTML overlays for the knob, hint and menu are projected from 3D positions every frame",
+      "detail": "A tap turns the knob for you and Enter works too; the menu is clipped to the doorway's projected circle, and Close or Escape swings the door shut",
+      "status": "built",
+      "date": "2026-12-16",
+      "video": "day-47/media/day-47.mp4",
+      "gif": "day-47/media/day-47.gif",
+      "poster": "day-47/media/poster.jpg"
     }
   ]
 }

@@ -1,0 +1,71 @@
+@font-face { font-family: "Alegreya SC"; src: url("./fonts/alegreya-sc-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Alegreya SC"; src: url("./fonts/alegreya-sc-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Mulish"; src: url("./fonts/mulish-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Mulish"; src: url("./fonts/mulish-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Mulish"; src: url("./fonts/mulish-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+
+/* Moss, butter yellow, oak. */
+:root {
+  --moss: #4f6b2c;
+  --moss-d: #2c3d17;
+  --butter: #f2d675;
+  --butter-l: #faefc4;
+  --oak: #7a4e2a;
+  --oak-d: #3b2414;
+  --serif: "Alegreya SC", Georgia, serif;
+  --sans: "Mulish", system-ui, sans-serif;
+}
+
+html, body { height: 100%; overflow: hidden; }
+body { margin: 0; background: linear-gradient(#fbf4d8, #f6e7b0 70%); color: var(--oak-d); font-family: var(--sans); }
+.cu-back { color: var(--oak-d); }
+
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; display: block; touch-action: none; }
+
+.sign { position: fixed; top: clamp(20px, 5vh, 48px); left: clamp(16px, 5vw, 64px); transition: opacity 0.6s ease; }
+.sign h1 { margin: 0 0 6px; font: 700 clamp(34px, 4.4vw, 60px)/1 var(--serif); color: var(--moss-d); }
+.sign p { margin: 0; font-size: 17px; color: var(--oak); font-weight: 600; }
+body.open .sign { opacity: 0; }
+
+.knob {
+  position: fixed; left: 0; top: 0; width: 84px; height: 84px; margin: -42px 0 0 -42px;
+  border: 0; border-radius: 50%; background: transparent; cursor: grab; touch-action: none;
+}
+.knob:focus-visible { outline: 3px solid var(--butter); outline-offset: 2px; }
+.knob.drag { cursor: grabbing; }
+body.open .knob { pointer-events: none; }
+
+.hint {
+  position: fixed; left: 0; top: 0; margin: 0; transform: translate(-50%, 0); white-space: nowrap;
+  font: 700 15px/1 var(--sans); color: var(--moss-d); background: var(--butter-l);
+  padding: 9px 16px; border-radius: 999px; transition: opacity 0.4s ease; pointer-events: none;
+}
+body.open .hint, body.turned .hint { opacity: 0; }
+
+.menu {
+  position: fixed; left: 0; top: 0; width: 100px; height: 100px; border-radius: 50%;
+  display: grid; place-items: center; pointer-events: none; opacity: 0;
+  color: var(--oak-d);
+}
+.menu-in { width: 66%; max-width: 420px; text-align: center; }
+.menu h2 { margin: 0 0 4px; font: 700 clamp(28px, 3.2vw, 44px)/1 var(--serif); color: var(--oak-d); }
+.menu h3 { margin: 18px 0 8px; font: 400 clamp(17px, 1.6vw, 22px)/1 var(--serif); color: var(--moss-d); }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.menu li { display: flex; justify-content: space-between; gap: 16px; font-size: clamp(14px, 1.25vw, 17px); line-height: 1.85; font-weight: 600; }
+.menu li b { font-weight: 700; color: var(--oak); }
+
+.close {
+  position: fixed; left: 50%; bottom: clamp(18px, 4vh, 40px); transform: translateX(-50%);
+  font: 700 15px/1 var(--sans); color: var(--butter-l); background: var(--moss-d);
+  border: 0; border-radius: 999px; padding: 13px 26px; cursor: pointer;
+  opacity: 0; pointer-events: none; transition: opacity 0.4s ease;
+}
+.close:focus-visible { outline: 3px solid var(--butter); outline-offset: 3px; }
+body.open .close { opacity: 1; pointer-events: auto; }
+
+@media (max-width: 640px) {
+  .menu-in { width: 64%; }
+  .menu h2 { font-size: 24px; }
+  .menu h3 { margin: 8px 0 4px; font-size: 15px; }
+  .menu li { line-height: 1.5; font-size: 11.5px; gap: 8px; }
+}
