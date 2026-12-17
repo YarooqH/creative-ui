@@ -1,0 +1,89 @@
+@font-face { font-family: "Shrikhand"; src: url("./fonts/shrikhand-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Golos Text"; src: url("./fonts/golos-text-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Golos Text"; src: url("./fonts/golos-text-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Golos Text"; src: url("./fonts/golos-text-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+
+/* Cherry, cream, forest green. Each season deals the three out differently. */
+:root {
+  --cherry: #b8202f;
+  --cream: #f7efe0;
+  --forest: #1f4a32;
+  --display: "Shrikhand", Georgia, serif;
+  --sans: "Golos Text", system-ui, sans-serif;
+}
+.layer[data-season="spring"] { --page: #efe4cf; --head: var(--forest); --bg: var(--cream); --ink: var(--forest); --acc: var(--cherry); --on-acc: var(--cream); }
+.layer[data-season="summer"] { --page: #f3dcd3; --head: var(--cherry); --bg: var(--cherry); --ink: var(--cream); --acc: var(--cream); --on-acc: var(--cherry); }
+.layer[data-season="autumn"] { --page: #d9dccb; --head: var(--forest); --bg: var(--forest); --ink: var(--cream); --acc: var(--cherry); --on-acc: var(--cream); }
+.layer[data-season="winter"] { --page: #eae6dc; --head: var(--cherry); --bg: var(--cream); --ink: var(--cherry); --acc: var(--forest); --on-acc: var(--cream); }
+
+html { background: #efe4cf; }
+body { margin: 0; font-family: var(--sans); }
+.cu-back { color: var(--forest); z-index: 20; }
+
+.stage { position: relative; }
+.layer { background: var(--page); color: var(--ink); min-height: 100vh; }
+.layer.top { position: absolute; inset: 0; clip-path: inset(0 0 100% 0); }
+#wax { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; pointer-events: none; z-index: 5; }
+
+.sheet { max-width: 1240px; margin: 0 auto; padding: clamp(24px, 4.5vh, 52px) clamp(16px, 4vw, 48px) 48px; }
+.head { color: var(--head); display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 26px; }
+.eyebrow { margin: 0 0 8px; font-weight: 700; font-size: 14px; }
+h1 { margin: 0; font: 400 clamp(42px, 5.6vw, 78px)/0.95 var(--display); color: var(--head); }
+.tag { margin: 12px 0 0; font-size: 18px; min-height: 1.4em; }
+
+.seasons { display: flex; gap: 6px; background: var(--bg); padding: 5px; border-radius: 999px; }
+.seasons button {
+  border: 0; border-radius: 999px; padding: 11px 18px; font: 700 15px/1 var(--sans);
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.seasons button[aria-pressed="true"] { background: var(--acc); color: var(--on-acc); }
+.seasons button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(3, 196px); gap: 16px; }
+.tile { background: var(--bg); color: var(--ink); border-radius: 22px; padding: 20px 22px; position: relative; overflow: hidden; }
+.tile h2 { margin: 0 0 12px; font: 700 14px/1 var(--sans); opacity: 0.8; }
+.mark-tile { grid-column: span 5; grid-row: span 2; display: flex; flex-direction: column; align-items: center; }
+.mark-tile svg { width: min(100%, 290px); flex: 1; min-height: 0; }
+.word { margin: 4px 0 4px; font: 400 26px/1 var(--display); }
+
+.colours { grid-column: span 4; }
+.swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: calc(100% - 26px); }
+.sw { border-radius: 14px; padding: 12px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 13px; }
+.sw b { font-size: 15px; }
+.sw.c1 { background: var(--cherry); color: var(--cream); }
+.sw.c2 { background: var(--cream); color: var(--forest); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--ink) 25%, transparent); }
+.sw.c3 { background: var(--forest); color: var(--cream); }
+
+.type { grid-column: span 3; }
+.aa { margin: 0; font: 400 46px/1 var(--display); }
+.aa2 { margin: 8px 0 0; font: 700 40px/1 var(--sans); }
+.spec { margin: 4px 0 0; font-size: 13px; }
+
+.pack { grid-column: span 4; grid-row: span 2; background: var(--acc); color: var(--on-acc); }
+.pack svg { width: 100%; height: calc(100% - 26px); }
+
+.pattern { grid-column: span 3; grid-row: span 2; }
+.tilebox { height: calc(100% - 26px); border-radius: 14px; background-size: 56px 56px; }
+
+.special { grid-column: span 5; display: flex; flex-direction: column; }
+.item { margin: 0; font: 400 clamp(22px, 2.2vw, 30px)/1.05 var(--display); }
+.desc { margin: 8px 0 0; font-size: 15px; max-width: 30rem; }
+.price { margin: auto 0 0; padding-top: 10px; font: 700 18px/1 var(--sans); }
+.price span { background: var(--acc); color: var(--on-acc); border-radius: 999px; padding: 6px 12px; }
+
+/* as the wax passes, each piece firms up out of a soft, slumped state */
+.soft { filter: blur(6px); transform: translateY(-10px) scaleY(1.12); transform-origin: 50% 0; opacity: 0.6; }
+.firm { transition: filter 0.7s ease, transform 0.8s cubic-bezier(.3,1.6,.5,1), opacity 0.5s ease; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: auto; }
+  .mark-tile, .colours, .type, .pack, .pattern, .special { grid-column: span 2; grid-row: auto; }
+  .mark-tile { height: 340px; }
+  .colours { height: 180px; }
+  .type { height: 220px; }
+  .pack { height: 320px; }
+  .pattern { height: 200px; }
+  .special { height: 210px; }
+  .seasons { width: 100%; justify-content: space-between; }
+  .seasons button { padding: 11px 12px; font-size: 14px; }
+}
