@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 48,
+      "folder": "day-48",
+      "title": "Melting Rebrand",
+      "track": "Remix",
+      "spark": "Bakery Brand Sheet and Wallpaper Melt",
+      "twist": "A seasonal rebrand that melts down the page",
+      "build": "The Proof & Crumb brand sheet in cherry, cream and forest green, dealt out differently each season. Picking a season melts the sheet from the top: a dripping band of wax runs down the page, and each tile reforms in the new identity as the wax passes over it",
+      "technique": "Two copies of the sheet are stacked. The top copy wears the new season and is clipped by a polygon that follows the Day 44 drip front (a wavy base plus rounded drips per cell), ported from the shader to JS. A canvas draws the wax band, its glossy lip and the shadow under it, and each piece firms up out of a blurred, slumped state once the front clears it",
+      "detail": "Each season swaps which of the three colours is the ground, the ink and the accent, so the mark, bag, pattern and counter special all change hands as the wax passes",
+      "status": "built",
+      "date": "2026-12-17",
+      "video": "day-48/media/day-48.mp4",
+      "gif": "day-48/media/day-48.gif",
+      "poster": "day-48/media/poster.jpg"
     }
   ]
 }
