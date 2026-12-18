@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 49,
+      "folder": "day-49",
+      "title": "One Circle",
+      "track": "Print",
+      "spark": "oliverhamrin's take a simple idea and take it seriously",
+      "twist": "Twelve posters from one circle",
+      "build": "A pinned poster made from a single circle in cadmium yellow, black and white. Each scroll step splits, crops, slices or repeats it into a new composition, from Whole through Halved, Eclipse, Grid and Rising to Whole again",
+      "technique": "Every composition is a list of pieces, and each piece is still the circle: a centre, a radius and a crop rectangle. Scrolling morphs every number to the next poster, with pieces a poster doesn't need folded onto one it does, so the circle visibly splits and merges; the ground colour wipes down from the top",
+      "detail": "Each poster holds for a moment before moving on, pieces start a beat apart so a split reads as a split, and the title and caption switch ink as the wipe passes them",
+      "status": "built",
+      "date": "2026-12-18",
+      "video": "day-49/media/day-49.mp4",
+      "gif": "day-49/media/day-49.gif",
+      "poster": "day-49/media/poster.jpg"
     }
   ]
 }
