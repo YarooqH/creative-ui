@@ -1,0 +1,43 @@
+@font-face { font-family: "Host Grotesk"; src: url("./fonts/host-grotesk-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Host Grotesk"; src: url("./fonts/host-grotesk-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+@font-face { font-family: "Crimson Pro"; src: url("./fonts/crimson-pro-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: block; }
+
+/* Cadmium yellow, black, white. Nothing else. */
+:root {
+  --yellow: #ffc20e;
+  --black: #000000;
+  --white: #ffffff;
+  --sans: "Host Grotesk", system-ui, sans-serif;
+  --serif: "Crimson Pro", Georgia, serif;
+}
+
+html { background: var(--white); }
+body { margin: 0; background: var(--white); color: var(--black); font-family: var(--sans); }
+.cu-back { color: var(--black); }
+
+.track { height: 1200vh; }
+.pin {
+  position: sticky; top: 0; height: 100vh; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center; gap: clamp(32px, 6vw, 96px);
+  padding: 4vh 16px;
+}
+.poster { height: min(88vh, 1100px); aspect-ratio: 3 / 4; max-width: 100%; display: block; overflow: hidden; box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.08); }
+.poster text { font-family: var(--sans); }
+#tTitle { font-weight: 800; font-size: 26px; letter-spacing: -0.01em; }
+#tNum { font-weight: 400; font-size: 22px; font-variant-numeric: tabular-nums; }
+#tWord { font-family: var(--serif); font-style: italic; font-size: 54px; }
+
+.note { width: 300px; }
+.note h1 { margin: 0 0 16px; font: 800 clamp(40px, 4.4vw, 64px)/0.92 var(--sans); letter-spacing: -0.03em; }
+.note p { margin: 0 0 16px; font-size: 18px; line-height: 1.5; }
+.now { font-size: 22px !important; font-variant-numeric: tabular-nums; }
+.now em { font-family: var(--serif); font-size: 30px; margin-left: 8px; }
+
+@media (max-width: 860px) {
+  .pin { flex-direction: column; gap: 16px; justify-content: flex-start; padding-top: 56px; }
+  .note { width: auto; text-align: center; }
+  .note h1 { font-size: 34px; margin-bottom: 6px; }
+  .note p:not(.now) { display: none; }
+  .now { margin: 0 !important; }
+  .poster { height: auto; width: min(100%, calc((100vh - 170px) * 0.75)); }
+}
