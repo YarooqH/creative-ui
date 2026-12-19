@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 50,
+      "folder": "day-50",
+      "title": "Flipbook Corner",
+      "track": "Micro",
+      "spark": "Ananth7e's every frame drawn in JavaScript",
+      "twist": "a page corner you thumb like a real flipbook",
+      "build": "Drag the bottom corner to flip rough pencil frames; a little runner crosses each page and carries on into the next scene. Flick it for momentum or press Flip to jump a scene.",
+      "technique": "Canvas 2D: every frame drawn by script with seeded, jittery two-pass pencil lines; the page curl reflects the corner across the fold line (perpendicular bisector of corner and pointer).",
+      "detail": "Kraft desk, graphite and red pencil. Gaegu + Lexend Deca.",
+      "status": "built",
+      "date": "2026-12-19",
+      "video": "day-50/media/day-50.mp4",
+      "gif": "day-50/media/day-50.gif",
+      "poster": "day-50/media/poster.jpg"
     }
   ]
 }
