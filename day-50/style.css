@@ -1,0 +1,37 @@
+@font-face { font-family: "Gaegu"; src: url("./fonts/gaegu-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Gaegu"; src: url("./fonts/gaegu-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Lexend Deca"; src: url("./fonts/lexend-deca-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Lexend Deca"; src: url("./fonts/lexend-deca-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+
+/* Kraft, graphite, red pencil. */
+:root {
+  --kraft: #b88d5c;
+  --kraft-l: #ecdcbc;
+  --graphite: #33312e;
+  --graphite-2: #4b4741;
+  --red: #c4362b;
+  --hand: "Gaegu", "Comic Sans MS", cursive;
+  --sans: "Lexend Deca", system-ui, sans-serif;
+}
+
+html { background: var(--kraft); }
+body { margin: 0; min-height: 100vh; color: var(--graphite); font-family: var(--sans); background: var(--kraft); }
+.cu-back { color: var(--graphite); }
+
+.desk { min-height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 16px; gap: 18px; }
+.head { text-align: center; max-width: 620px; }
+.head h1 { margin: 0 0 6px; font: 700 clamp(44px, 5vw, 66px)/1 var(--hand); color: var(--graphite); }
+.head p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--graphite-2); }
+
+.pad { width: min(980px, 96vw); aspect-ratio: 980 / 560; position: relative; }
+#book { width: 100%; height: 100%; max-width: none; display: block; touch-action: none; cursor: grab; }
+#book.drag { cursor: grabbing; }
+
+.controls { display: flex; align-items: center; gap: 16px; }
+#flip {
+  font: 600 16px/1 var(--sans); color: var(--kraft-l); background: var(--graphite);
+  border: 0; border-radius: 999px; padding: 14px 30px; cursor: pointer;
+}
+#flip:hover { background: var(--red); }
+#flip:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.hint { font: 700 22px/1 var(--hand); color: var(--graphite-2); transition: opacity 0.4s ease; }
