@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 51,
+      "folder": "day-51",
+      "title": "Pour-Over Timer",
+      "track": "Micro",
+      "spark": "photonisdead's morning coffee post",
+      "twist": "a brew timer where the carafe is the progress bar",
+      "build": "A pour-over timer that walks through bloom, pour and drip. The kettle swings in for each pour, the grounds bloom and bubble, and coffee drips through to fill the carafe as the clock runs.",
+      "technique": "SVG driven by a precomputed brew model: a pour schedule, water soaking into the grounds, and drainage proportional to the water on the bed; a wavy surface path, falling drips and ripples.",
+      "detail": "Cold brew brown, oat and copper. Caprasimo + Sen.",
+      "status": "built",
+      "date": "2026-12-20",
+      "video": "day-51/media/day-51.mp4",
+      "gif": "day-51/media/day-51.gif",
+      "poster": "day-51/media/poster.jpg"
     }
   ]
 }
