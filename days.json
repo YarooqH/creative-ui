@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 52,
+      "folder": "day-52",
+      "title": "Descent",
+      "track": "Scroll",
+      "spark": "hewarsaber's Midjourney deep-sea explorations",
+      "twist": "a scroll dive where your cursor becomes the torch",
+      "build": "One long scroll from the sea surface to the bottom of the trench. Light rays fade, a depth gauge counts down through the zones, and once it is dark the cursor is a torch that finds ten glowing creatures.",
+      "technique": "Fixed canvas: water colour sampled by depth, a darkness layer with a destination-out torch hole, creature bodies drawn beneath it and photophores added on top with additive blending.",
+      "detail": "Surface turquoise to abyss black, bioluminescent cyan. Unica One + Nunito.",
+      "status": "built",
+      "date": "2026-12-21",
+      "video": "day-52/media/day-52.mp4",
+      "gif": "day-52/media/day-52.gif",
+      "poster": "day-52/media/poster.jpg"
     }
   ]
 }
