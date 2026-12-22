@@ -1,0 +1,53 @@
+@font-face { font-family: "Fredoka"; src: url("./fonts/fredoka-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+@font-face { font-family: "Fredoka"; src: url("./fonts/fredoka-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "DM Mono"; src: url("./fonts/dm-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "DM Mono"; src: url("./fonts/dm-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+
+/* Birch ply, primary marbles, navy. */
+:root {
+  --navy: #142640;
+  --navy-2: #1d3456;
+  --birch: #f0dfbd;
+  --birch-2: #c9b48d;
+  --red: #e5402f;
+  --yellow: #f5c518;
+  --blue: #3b7bf0;
+  --round: "Fredoka", system-ui, sans-serif;
+  --mono: "DM Mono", ui-monospace, monospace;
+}
+
+html { background: var(--navy); }
+body { margin: 0; min-height: 100vh; color: var(--birch); font-family: var(--round); background: radial-gradient(90% 80% at 68% 45%, #21406a 0%, var(--navy) 70%); }
+.cu-back { color: var(--birch-2); }
+
+.room { min-height: 100vh; display: grid; grid-template-columns: minmax(300px, 440px) minmax(0, 1fr); align-items: center; }
+.panel { padding: 48px 24px 48px clamp(24px, 6vw, 96px); }
+.panel h1 { margin: 0 0 18px; font: 600 clamp(36px, 3.6vw, 52px)/1.05 var(--round); color: var(--birch); }
+.count { margin: 0 0 22px; display: flex; align-items: baseline; gap: 12px; }
+#done { font: 600 clamp(64px, 7vw, 96px)/1 var(--round); color: var(--yellow); font-variant-numeric: tabular-nums; min-width: 1.2ch; }
+.of { font: 500 15px var(--mono); color: var(--birch-2); }
+
+.tasks { list-style: none; margin: 0 0 28px; padding: 0; font: 400 14.5px/1 var(--mono); }
+.tasks li { display: grid; grid-template-columns: 14px 1fr auto; gap: 12px; align-items: center; padding: 6px 0; color: #8496b4; transition: color .3s; }
+.tasks li .dot { width: 12px; height: 12px; border-radius: 50%; background: transparent; box-shadow: inset 0 0 0 1.5px #4a5f82; transition: background .3s, box-shadow .3s; }
+.tasks li .pct { color: #8496b4; font-variant-numeric: tabular-nums; }
+.tasks li.now { color: var(--birch); }
+.tasks li.now .pct { color: var(--birch); }
+.tasks li.now .dot { box-shadow: inset 0 0 0 1.5px var(--birch); }
+.tasks li.done { color: var(--birch-2); }
+.tasks li.done .dot { box-shadow: none; }
+
+.controls button { font: 600 17px/1 var(--round); padding: 14px 30px; border-radius: 999px; border: 0; background: var(--birch); color: var(--navy); cursor: pointer; transition: transform .15s, background .2s; }
+.controls button:hover { background: #fff3da; }
+.controls button:active { transform: translateY(1px); }
+.controls button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+.stage { height: 100vh; position: relative; }
+#run { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+
+@media (max-width: 820px) {
+  .room { grid-template-columns: 1fr; }
+  .stage { height: 64vh; order: -1; }
+  .panel { padding: 8px 16px 80px; }
+  .tasks { font-size: 13.5px; }
+}

@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 53,
+      "folder": "day-53",
+      "title": "Marble Run Loader",
+      "track": "3D",
+      "spark": "alimdesigner_'s design has no limits post",
+      "twist": "a progress loader you can watch fill up",
+      "build": "A plywood marble run that works as a progress loader. Every task that finishes drops a marble into the hopper; it rolls down the ramps, bounces off the rails and queues in the tray, so the tray fills as the work gets done.",
+      "technique": "Three.js with canvas-painted ply textures and soft shadows; each marble is a tiny simulation that rolls with a = 5/7 g sin θ, flies off ramp ends, bounces off the side rails and stacks against the tray stop.",
+      "detail": "Birch ply, primary marbles, navy. Fredoka + DM Mono.",
+      "status": "built",
+      "date": "2026-12-22",
+      "video": "day-53/media/day-53.mp4",
+      "gif": "day-53/media/day-53.gif",
+      "poster": "day-53/media/poster.jpg"
     }
   ]
 }
