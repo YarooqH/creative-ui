@@ -1,0 +1,37 @@
+@font-face { font-family: "Grandstander"; src: url("./fonts/grandstander-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Grandstander"; src: url("./fonts/grandstander-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+@font-face { font-family: "Wix Madefor Text"; src: url("./fonts/wix-madefor-text-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Wix Madefor Text"; src: url("./fonts/wix-madefor-text-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+
+/* Kelp green, deep navy, diver orange. */
+:root {
+  --navy: #0f1f3d;
+  --navy-2: #1a2f55;
+  --kelp: #3f7a4a;
+  --kelp-l: #9cc79a;
+  --foam: #e8f0de;
+  --orange: #f26b21;
+  --hand: "Grandstander", "Comic Sans MS", cursive;
+  --sans: "Wix Madefor Text", system-ui, sans-serif;
+}
+
+html { background: var(--navy); }
+body { margin: 0; min-height: 100vh; color: var(--foam); font-family: var(--sans); background: radial-gradient(90% 70% at 50% 45%, #1d3d4a 0%, var(--navy) 70%); }
+.cu-back { color: var(--kelp-l); }
+
+.desk { min-height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 16px 72px; gap: 18px; }
+.head { text-align: center; max-width: 620px; }
+.head h1 { margin: 0 0 8px; font: 800 clamp(44px, 5vw, 68px)/1.05 var(--hand); color: var(--foam); }
+.head p { margin: 0; font-size: 16px; line-height: 1.5; color: #b9cdbd; }
+
+.pad { width: min(980px, 96vw); aspect-ratio: 980 / 560; position: relative; }
+#book { width: 100%; height: 100%; max-width: none; display: block; touch-action: none; cursor: grab; }
+#book.drag { cursor: grabbing; }
+
+.controls { display: flex; align-items: center; gap: 18px; }
+#flip { font: 600 16px/1 var(--sans); color: #1b0d04; background: var(--orange); border: 0; border-radius: 999px; padding: 14px 32px; cursor: pointer; transition: background .2s, transform .15s; }
+#flip:hover { background: #ff8a4a; }
+#flip:active { transform: translateY(1px); }
+#flip:focus-visible { outline: 3px solid var(--foam); outline-offset: 3px; }
+.depth { font: 800 26px/1 var(--hand); color: var(--orange); min-width: 4.2ch; font-variant-numeric: tabular-nums; }
+.hint { font: 600 18px/1 var(--hand); color: var(--kelp-l); transition: opacity 0.4s ease; }

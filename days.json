@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 54,
+      "folder": "day-54",
+      "title": "Flip Dive",
+      "track": "Remix",
+      "spark": "Flipbook Corner and Descent",
+      "twist": "the flipbook runner becomes a diver",
+      "build": "A pencil flipbook of a diver heading down. Each page is ten metres deeper, so the paper darkens frame by frame, the pencil turns to chalk, and the diver's lamp switches on to find a jelly, lanternfish, a siphonophore and an anglerfish on the way to the seabed.",
+      "technique": "The Day 50 canvas flipbook (fold-line page curl, drag momentum, Flip tween) with Day 52's depth ramp painted into every frame; objects sit at fixed depths and shift up the page as the diver descends.",
+      "detail": "Kelp green, deep navy and diver orange. Grandstander + Wix Madefor Text.",
+      "status": "built",
+      "date": "2026-12-23",
+      "video": "day-54/media/day-54.mp4",
+      "gif": "day-54/media/day-54.gif",
+      "poster": "day-54/media/poster.jpg"
     }
   ]
 }
