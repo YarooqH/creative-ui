@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 55 · Punched Light</title>
+  <meta name="description" content="A headline punched as holes in a kraft card. A lamp throws the letters onto the wall, and tilting the card skews them.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Punched Light">
+  <meta property="og:description" content="A headline punched as holes in a kraft card. A lamp throws the letters onto the wall, and tilting the card skews them.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-55/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-55/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="room" role="img" aria-label="A kraft card with words punched through it. A lamp shines through the holes and throws the words onto the wall behind. Move the pointer to tilt the card."></canvas>
+  <header class="top">
+    <h1>Punched Light</h1>
+    <p>Move to tilt the card. The lamp throws every hole onto the wall.</p>
+  </header>
+  <form class="punch" id="punch" autocomplete="off">
+    <label for="words" class="sr">Words to punch</label>
+    <input id="words" maxlength="16" placeholder="Your words" spellcheck="false">
+    <button type="submit">Punch</button>
+  </form>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>

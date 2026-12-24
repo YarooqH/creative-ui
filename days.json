@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 55,
+      "folder": "day-55",
+      "title": "Punched Light",
+      "track": "Print",
+      "spark": "LouVisual's Puncta",
+      "twist": "a punched card that projects its headline",
+      "build": "A headline punched as holes in a kraft card. A lamp shines through the holes and throws the letters onto the wall behind; move the pointer to tilt the card and the projection skews and stretches. Type your own words and the card is re-punched hole by hole.",
+      "technique": "Canvas 2D with a small 3D setup: Doto glyphs are split into dots by flood fill, each hole is projected from the lamp through the tilted card onto the wall, and the local Jacobian of that chain shapes every hole and light spot.",
+      "detail": "Kraft, punch black and beam yellow. Doto + Chivo.",
+      "status": "built",
+      "date": "2026-12-24",
+      "video": "day-55/media/day-55.mp4",
+      "gif": "day-55/media/day-55.gif",
+      "poster": "day-55/media/poster.jpg"
     }
   ]
 }
