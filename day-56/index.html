@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 56 · Lino Press</title>
+  <meta name="description" content="Page changes as a print run: a roller inks a carved lino block, the paper presses down, and peeling it back shows the next page.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lino Press">
+  <meta property="og:description" content="Page changes as a print run: a roller inks a carved lino block, the paper presses down, and peeling it back shows the next page.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-56/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-56/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Pages">
+    <button type="button" data-p="0" aria-current="page">Home</button>
+    <button type="button" data-p="1">Prints</button>
+    <button type="button" data-p="2">Classes</button>
+    <button type="button" data-p="3">Visit</button>
+  </nav>
+  <canvas id="bed" aria-hidden="true"></canvas>
+  <main class="sr" id="text" aria-live="polite"></main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>
