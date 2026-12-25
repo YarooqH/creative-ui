@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 56,
+      "folder": "day-56",
+      "title": "Lino Press",
+      "track": "Transition",
+      "spark": "Palakonweb's Imageory textures",
+      "twist": "every page change is a print run",
+      "build": "A small studio site where changing page runs the press: the carved lino block for the next page slides onto the bed, a brayer rolls teal ink over it, a fresh sheet folds over and presses down, then peels back face up with the new page printed on it.",
+      "technique": "Canvas 2D: each page is drawn once as a mask, then turned into a mirrored raised block, its wet ink, and a speckled print on paper; the sheet turns on a hinge between the two halves and shows its back or its printed face depending on the angle.",
+      "detail": "Teal ink, kraft and tomato. Kalnia + Hind.",
+      "status": "built",
+      "date": "2026-12-25",
+      "video": "day-56/media/day-56.mp4",
+      "gif": "day-56/media/day-56.gif",
+      "poster": "day-56/media/poster.jpg"
     }
   ]
 }
