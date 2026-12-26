@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 57,
+      "folder": "day-57",
+      "title": "Wax Seal",
+      "track": "Micro",
+      "spark": "AleRVG: some rituals survive their purpose",
+      "twist": "A confirm button that has to be held like a seal stick",
+      "build": "Hold to pour wax into a pool that is the progress ring. Let go early and it melts back. Hold to the end and a brass seal stamps a monogram, lifts away, and the wax cools from glossy to matte.",
+      "technique": "Canvas 2D pool with lobed edge wobble, drips, radial gloss that fades as it cools, embossed monogram",
+      "detail": "Parchment, wax burgundy and brass; IM Fell English + Urbanist",
+      "status": "built",
+      "date": "2026-12-26",
+      "video": "day-57/media/day-57.mp4",
+      "gif": "day-57/media/day-57.gif",
+      "poster": "day-57/media/poster.jpg"
     }
   ]
 }
