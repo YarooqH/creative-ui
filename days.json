@@ -448,6 +448,22 @@
       "technique": "Lighthouse, OG images",
       "detail": "Every piece loads in under 2s",
       "status": "planned"
+    },
+    {
+      "day": 59,
+      "folder": "day-59",
+      "title": "Lantern Wishes",
+      "track": "3D",
+      "spark": "AnglsAI: the moon series",
+      "twist": "A wish box that sends a paper lantern up a night river",
+      "build": "A Three.js river under a low moon. Type a wish and it is written on a paper lantern by the bank; the wick catches, the lantern lifts off the water and drifts upstream to join the others, laying an apricot streak on the silver water.",
+      "technique": "Three.js sprites and open cylinders with canvas paper textures, water shader with a moon path and per-lantern reflection streaks, canvas silhouettes",
+      "detail": "Indigo night, lantern apricot and river silver; Bellefair + Be Vietnam Pro",
+      "status": "built",
+      "date": "2026-12-28",
+      "video": "day-59/media/day-59.mp4",
+      "gif": "day-59/media/day-59.gif",
+      "poster": "day-59/media/poster.jpg"
     }
   ]
 }
