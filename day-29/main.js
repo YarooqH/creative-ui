@@ -134,6 +134,21 @@ let hoverTimer = 0;
 const touch = matchMedia("(hover: none)").matches;
 if (touch) document.querySelector(".lede").textContent = "Tap a row to preview it, then Open.";
 
+let wave = 0, waveTimer = 0;
+function flipIn(row) {
+  const at = wave++ * 70;
+  clearTimeout(waveTimer); waveTimer = setTimeout(() => (wave = 0), 400);
+  row.num.forEach((f, k) => f.to(row.label[k], 9, at + k * 30));
+  row.title.forEach((f, k) => { if (row.text[k] !== " ") f.to(row.text[k], 6, at + 120 + k * 22); });
+}
+const seen = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    seen.unobserve(e.target);
+    flipIn(rows.find((r) => r.el === e.target));
+  }
+}, { root: board, rootMargin: "0px 0px 40px 0px" });
+
 function build(days) {
   board.innerHTML = "";
   days.forEach((d, i) => {
@@ -156,11 +171,11 @@ function build(days) {
     const row = { el: a, day: d, num: n, title: t };
     rows.push(row);
 
-    // Flip every row in, top to bottom.
-    const label = pad(d.day);
-    const text = clean(d.title).padEnd(COLS, " ");
-    n.forEach((f, k) => f.to(label[k], 9, i * 70 + k * 30));
-    t.forEach((f, k) => { if (text[k] !== " ") f.to(text[k], 6, i * 70 + 120 + k * 22); });
+    // Rows flip in as they come into view, top to bottom, so a long board
+    // still opens quickly and the rows further down flip when you reach them.
+    row.label = pad(d.day);
+    row.text = clean(d.title).padEnd(COLS, " ");
+    seen.observe(a);
 
     a.addEventListener("pointerenter", () => {
       if (touch) return;
