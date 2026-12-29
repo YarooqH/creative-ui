@@ -12,7 +12,7 @@
   --navy: #1b2440;
   --navy-2: #3a4566;
   --mustard: #d6a21f;
-  --mustard-d: #a07614;
+  --mustard-d: #7d5a0b;
   --sans: "Libre Franklin", system-ui, sans-serif;
   --serif: "Source Serif 4", Georgia, serif;
 }
@@ -38,7 +38,7 @@ body { margin: 0; background: var(--paper); color: var(--navy); font-family: var
 .lede { font-style: italic; font-size: 22px !important; }
 .outro { min-height: 110vh; }
 
-.step { opacity: 0.35; transition: opacity 0.4s ease; }
+.step { opacity: 0.8; transition: opacity 0.4s ease; }
 .step.on { opacity: 1; }
 
 .labels { position: absolute; inset: 4vh 0; pointer-events: none; }
