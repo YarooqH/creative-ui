@@ -9,11 +9,11 @@
   --rye: #4a2f1b;
   --rye-2: #6e5340;
   --accent: #e9799b;
-  --on-accent: #4a2f1b;
+  --on-accent: #3a2312;
   --display: "Bowlby One", Impact, sans-serif;
   --sans: "Atkinson Hyperlegible", system-ui, sans-serif;
 }
-body[data-season="summer"] { --accent: #f3a13b; --on-accent: #4a2f1b; }
+body[data-season="summer"] { --accent: #f3a13b; --on-accent: #3a2312; }
 body[data-season="autumn"] { --accent: #b3303d; --on-accent: #f6f1e7; }
 body[data-season="winter"] { --accent: #5b8fd6; --on-accent: #241608; }
 
@@ -89,3 +89,4 @@ h1 { margin: 0; font: 400 clamp(40px, 5.6vw, 76px)/0.95 var(--display); letter-s
   .seasons button { padding: 11px 12px; font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .sweep.go, .swap.pop { animation: none; } }
+.cu-back { color: var(--on-accent); opacity: 1; }
