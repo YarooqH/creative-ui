@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 33 · One Stroke Settings</title>
+  <meta name="description" content="A settings card painted in lacquer ink on celadon paper. Every switch, slider and checkbox is a single brush stroke that presses thicker when you move slowly.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One Stroke Settings">
+  <meta property="og:description" content="A settings card painted in lacquer ink on celadon paper. Every switch, slider and checkbox is a single brush stroke that presses thicker when you move slowly.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-33/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-33/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Settings</h1>
+    <p class="sub">Every control is one stroke. Move slowly to press harder.</p>
+
+    <div class="row">
+      <label for="quiet">Quiet hours</label>
+      <span class="ctl toggle"><canvas></canvas><input type="checkbox" role="switch" id="quiet" checked></span>
+    </div>
+    <div class="row">
+      <label for="gold">Gold leaf</label>
+      <span class="ctl toggle"><canvas></canvas><input type="checkbox" role="switch" id="gold"></span>
+    </div>
+    <div class="row">
+      <label for="weight">Brush weight</label>
+      <span class="ctl slider"><canvas></canvas><input type="range" id="weight" min="0" max="100" value="58"></span>
+    </div>
+    <div class="row">
+      <label for="water">Water</label>
+      <span class="ctl slider"><canvas></canvas><input type="range" id="water" min="0" max="100" value="35"></span>
+    </div>
+    <fieldset class="row checks">
+      <legend>Show</legend>
+      <label class="check"><span class="ctl box"><canvas></canvas><input type="checkbox" id="grid"></span>Grid</label>
+      <label class="check"><span class="ctl box"><canvas></canvas><input type="checkbox" id="seal" checked></span>Seal</label>
+      <label class="check"><span class="ctl box"><canvas></canvas><input type="checkbox" id="date"></span>Date</label>
+    </fieldset>
+    <div class="actions">
+      <span class="save-wrap"><canvas id="enso" aria-hidden="true"></canvas><button type="button" id="save">Save</button></span>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
