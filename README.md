@@ -56,6 +56,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 43 | [Bakery Brand Sheet](day-43/) | [Open](https://yarooqh.github.io/creative-ui/day-43/) | A brand identity sheet × a bakery that rebrands each season |
 | 44 | [Wallpaper Melt](day-44/) | [Open](https://yarooqh.github.io/creative-ui/day-44/) | A lock screen × wallpapers that melt like warm wax |
 | 45 | [Press Studies](day-45/) | [Open](https://yarooqh.github.io/creative-ui/day-45/) | Motion prompts × six buttons with physical presses |
+| 46 | [How a Zipper Works](day-46/) | [Open](https://yarooqh.github.io/creative-ui/day-46/) | A history explainer × a diagram that zips as you scroll |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
