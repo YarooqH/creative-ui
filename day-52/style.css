@@ -1,0 +1,33 @@
+@font-face { font-family: "Unica One"; src: url("./fonts/unica-one-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Nunito"; src: url("./fonts/nunito-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Nunito"; src: url("./fonts/nunito-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+
+/* Surface turquoise to abyss black, bioluminescent cyan. */
+:root {
+  --surface: #2fc4c0;
+  --deep: #062238;
+  --abyss: #010509;
+  --glow: #5ff6ff;
+  --ink: var(--deep);
+  --display: "Unica One", Impact, sans-serif;
+  --sans: "Nunito", system-ui, sans-serif;
+}
+
+html { background: var(--abyss); }
+body { margin: 0; color: var(--ink); font-family: var(--sans); background: var(--abyss); }
+body.dark { --ink: var(--glow); cursor: none; }
+.cu-back { color: var(--ink); position: fixed; z-index: 5; }
+
+#sea { position: fixed; inset: 0; width: 100vw; height: 100vh; max-width: none; display: block; z-index: 0; }
+.track { height: 1100vh; }
+
+.intro { position: absolute; top: 0; left: 0; right: 0; height: 52vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; z-index: 2; padding: 0 16px; color: var(--deep); }
+.intro h1 { margin: 0; font: 400 clamp(72px, 13vw, 190px)/0.9 var(--display); letter-spacing: 0.02em; }
+.intro p { margin: 14px 0 0; font-size: clamp(16px, 1.6vw, 20px); font-weight: 700; color: #0b4157; }
+
+.gauge { position: fixed; left: clamp(16px, 4vw, 56px); bottom: clamp(56px, 8vh, 88px); z-index: 3; color: var(--ink); transition: color .6s; pointer-events: none; }
+.gauge p { margin: 0; }
+.depth { font: 400 clamp(56px, 8vw, 112px)/0.9 var(--display); font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+.depth small { font-size: 0.4em; margin-left: 0.15em; }
+.zone { margin-top: 8px !important; font-size: 20px; font-weight: 700; }
+.meta { margin-top: 6px !important; display: flex; gap: 18px; font-size: 15px; opacity: 0.85; }
