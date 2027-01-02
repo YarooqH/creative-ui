@@ -18,6 +18,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 04 | [Halftone Weather](day-04/) | [Open](https://yarooqh.github.io/creative-ui/day-04/) | The halftone image posts × a weather radar |
 | 05 | [Sticky Recipe](day-05/) | [Open](https://yarooqh.github.io/creative-ui/day-05/) | The sticky product scroll × a cooking recipe |
 | 06 | [Dithered Snow Globe](day-06/) | [Open](https://yarooqh.github.io/creative-ui/day-06/) | The dithered Midjourney style × a snow globe |
+| 07 | [Colour Board](day-07/) | [Open](https://yarooqh.github.io/creative-ui/day-07/) | Days 1 and 4, remixed |
 | 08 | [Ember Pricing](day-08/) | [Open](https://yarooqh.github.io/creative-ui/day-08/) | The vermilion monochrome series × a pricing table |
 | 09 | [Instant Film](day-09/) | [Open](https://yarooqh.github.io/creative-ui/day-09/) | View Transitions from card to page × instant film |
 | 10 | [Field Notes](day-10/) | [Open](https://yarooqh.github.io/creative-ui/day-10/) | The clean UI blueprint × a naturalist's field journal |
@@ -47,6 +48,8 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 ![Day 05, Sticky Recipe](day-05/media/day-05.gif)
 
 ![Day 06, Dithered Snow Globe](day-06/media/day-06.gif)
+
+![Day 07, Colour Board](day-07/media/day-07.gif)
 
 ## Layout
 
