@@ -43,6 +43,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 29 | [Index Board](day-29/) | [Open](https://yarooqh.github.io/creative-ui/day-29/) | The departure board and instant film pieces × an index of every piece |
 | 31 | [Monument Type](day-31/) | [Open](https://yarooqh.github.io/creative-ui/day-31/) | Giant letters on a plaza × a sundial |
 | 32 | [ASCII Darkroom](day-32/) | [Open](https://yarooqh.github.io/creative-ui/day-32/) | Photos set in type × a darkroom contact sheet |
+| 33 | [One Stroke Settings](day-33/) | [Open](https://yarooqh.github.io/creative-ui/day-33/) | One brush stroke per control × a settings card |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
