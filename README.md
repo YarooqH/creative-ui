@@ -52,6 +52,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 39 | [Living Empty States](day-39/) | [Open](https://yarooqh.github.io/creative-ui/day-39/) | Small looping animations × empty states that notice you |
 | 40 | [Metamorphosis](day-40/) | [Open](https://yarooqh.github.io/creative-ui/day-40/) | The life of a butterfly × one outline morphing on scroll |
 | 41 | [Pull-Chain Dark Mode](day-41/) | [Open](https://yarooqh.github.io/creative-ui/day-41/) | A dark mode toggle × a lamp's pull chain |
+| 42 | [Erase the Dark](day-42/) | [Open](https://yarooqh.github.io/creative-ui/day-42/) | Eraser Wipe and Pull-Chain Dark Mode × rubbing out the dark to find the switch |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
