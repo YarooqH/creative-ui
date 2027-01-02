@@ -1,0 +1,33 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 22.5,
+  "fps": 30,
+  "time": "2026-12-13T09:41:00",
+  "poster": 3.5,
+  "cursor": true,
+  "gif": { "width": 560, "fps": 15, "colors": 128 },
+  "actions": [
+    { "at": 1.2, "move": [1056, 245], "over": 0.8 },
+    { "at": 2.2, "down": true },
+    { "at": 2.3, "move": [1066, 560], "over": 1.6 },
+    { "at": 4.0, "move": [1060, 700], "over": 0.6 },
+    { "at": 4.8, "up": true },
+    { "at": 6.8, "move": [1056, 245], "over": 0.6 },
+    { "at": 7.6, "down": true },
+    { "at": 7.7, "move": [1050, 420], "over": 0.8 },
+    { "at": 8.6, "move": [1052, 330], "over": 0.5 },
+    { "at": 9.2, "up": true },
+    { "at": 9.4, "move": [1056, 245], "over": 0.4 },
+    { "at": 10.0, "down": true },
+    { "at": 10.1, "move": [1060, 720], "over": 1.4 },
+    { "at": 11.7, "up": true },
+    { "at": 13.5, "move": [398, 622], "over": 1.0 },
+    { "at": 14.8, "click": true },
+    { "at": 17.2, "move": [1056, 245], "over": 0.8 },
+    { "at": 18.2, "down": true },
+    { "at": 18.3, "move": [1056, 700], "over": 1.5 },
+    { "at": 20.0, "up": true },
+    { "at": 21.0, "move": [1500, 900], "over": 1.0 }
+  ]
+}
