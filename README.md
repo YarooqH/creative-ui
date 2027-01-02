@@ -42,6 +42,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 28 | [Spell Sky](day-28/) | [Open](https://yarooqh.github.io/creative-ui/day-28/) | Spellbook Palette and Eclipse Clock × spells that change the sky |
 | 29 | [Index Board](day-29/) | [Open](https://yarooqh.github.io/creative-ui/day-29/) | The departure board and instant film pieces × an index of every piece |
 | 31 | [Monument Type](day-31/) | [Open](https://yarooqh.github.io/creative-ui/day-31/) | Giant letters on a plaza × a sundial |
+| 32 | [ASCII Darkroom](day-32/) | [Open](https://yarooqh.github.io/creative-ui/day-32/) | Photos set in type × a darkroom contact sheet |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
