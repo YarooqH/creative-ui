@@ -62,6 +62,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 49 | [One Circle](day-49/) | [Open](https://yarooqh.github.io/creative-ui/day-49/) | A simple idea taken seriously × twelve posters from one circle |
 | 50 | [Flipbook Corner](day-50/) | [Open](https://yarooqh.github.io/creative-ui/day-50/) | Thumb a pencil flipbook's corner and a runner crosses the pages |
 | 51 | [Pour-Over Timer](day-51/) | [Open](https://yarooqh.github.io/creative-ui/day-51/) | A brew timer where the coffee in the carafe is the progress bar |
+| 52 | [Descent](day-52/) | [Open](https://yarooqh.github.io/creative-ui/day-52/) | Scroll to the trench floor; your cursor is the torch |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
