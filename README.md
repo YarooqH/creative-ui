@@ -58,6 +58,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 45 | [Press Studies](day-45/) | [Open](https://yarooqh.github.io/creative-ui/day-45/) | Motion prompts × six buttons with physical presses |
 | 46 | [How a Zipper Works](day-46/) | [Open](https://yarooqh.github.io/creative-ui/day-46/) | A history explainer × a diagram that zips as you scroll |
 | 47 | [Hillside Door](day-47/) | [Open](https://yarooqh.github.io/creative-ui/day-47/) | A round door in a hill × a menu behind a turning knob |
+| 48 | [Melting Rebrand](day-48/) | [Open](https://yarooqh.github.io/creative-ui/day-48/) | Bakery Brand Sheet and Wallpaper Melt × a rebrand that melts down the page |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
