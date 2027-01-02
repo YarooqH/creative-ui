@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 49 · One Circle</title>
+  <meta name="description" content="A poster built from a single circle. Each scroll step splits, crops or repeats it into a new composition, twelve in all.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One Circle">
+  <meta property="og:description" content="A poster built from a single circle. Each scroll step splits, crops or repeats it into a new composition, twelve in all.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-49/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-49/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="track" id="track">
+    <div class="pin">
+      <aside class="note">
+        <h1>One Circle</h1>
+        <p>One shape, taken seriously. Scroll, and it is split, cropped and repeated into twelve posters.</p>
+        <p class="now"><span id="num">01</span> <em id="word">Whole</em></p>
+      </aside>
+      <svg class="poster" id="poster" viewBox="0 0 600 800" role="img" aria-label="A poster made from one circle">
+        <defs id="defs"></defs>
+        <rect id="bg0" width="600" height="800"></rect>
+        <rect id="bg1" width="600" height="0"></rect>
+        <g id="shapes"></g>
+        <text id="tTitle" x="36" y="56">One Circle</text>
+        <text id="tNum" x="564" y="56" text-anchor="end">01/12</text>
+        <text id="tWord" x="34" y="764">Whole</text>
+      </svg>
+    </div>
+  </div>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 44 · Wallpaper Melt</title>
+  <meta name="description" content="A phone lock screen where pulling the clock down melts the wallpaper like warm wax into the next one, and the clock reflows to a new width.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wallpaper Melt">
+  <meta property="og:description" content="A phone lock screen where pulling the clock down melts the wallpaper like warm wax into the next one, and the clock reflows to a new width.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-44/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-44/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="preload" href="./fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="intro">
+      <h1>Wallpaper Melt</h1>
+      <p>Pull the clock down. The wallpaper softens like warm wax and drips away into the next one, and the clock settles into a new width.</p>
+      <button class="melt" id="melt" type="button">Melt</button>
+    </section>
+
+    <div class="phone" id="phone">
+      <canvas id="wall" aria-hidden="true"></canvas>
+      <div class="island" aria-hidden="true"></div>
+      <div class="status" aria-hidden="true">
+        <span>Pearl</span>
+        <span class="battery"><i></i></span>
+      </div>
+      <div class="lock">
+        <p class="date" id="date"></p>
+        <div class="clock" id="clock" role="button" tabindex="0" aria-label="Pull down to change the wallpaper"><span id="time">09:41</span></div>
+      </div>
+      <p class="hint" id="hint">Pull the clock down</p>
+      <div class="bar" aria-hidden="true"></div>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>

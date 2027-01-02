@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 51 · Pour-Over Timer</title>
+  <meta name="description" content="A pour-over brew timer where the coffee rising in the carafe is the progress bar, through bloom, pour and drip.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pour-Over Timer">
+  <meta property="og:description" content="A pour-over brew timer where the coffee rising in the carafe is the progress bar, through bloom, pour and drip.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-51/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-51/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="bar">
+    <section class="panel">
+      <h1>Pour-Over</h1>
+      <ol class="stages" aria-label="Stages">
+        <li data-s="bloom" class="on">Bloom</li>
+        <li data-s="pour">Pour</li>
+        <li data-s="drip">Drip</li>
+      </ol>
+      <p class="clock"><span id="time">0:00</span><span class="of">of 3:30</span></p>
+      <p class="say" id="say" aria-live="polite">18 g of coffee, 300 g of water. Press Start and pour.</p>
+      <p class="grams"><span id="poured">0</span> g poured · <span id="cup">0</span> g in the carafe</p>
+      <div class="controls">
+        <button type="button" id="go">Start</button>
+        <button type="button" id="reset" class="ghost">Reset</button>
+      </div>
+    </section>
+    <figure class="scene" aria-hidden="true">
+      <svg id="art" viewBox="0 0 400 600">
+        <defs>
+          <linearGradient id="brew" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8a4a26"/>
+            <stop offset="0.25" stop-color="#5a2f18"/>
+            <stop offset="1" stop-color="#2e170c"/>
+          </linearGradient>
+          <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#8f4a26"/>
+            <stop offset="0.35" stop-color="#e09a68"/>
+            <stop offset="0.55" stop-color="#c8794a"/>
+            <stop offset="1" stop-color="#7a3d1e"/>
+          </linearGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#efe3cc" stop-opacity="0.16"/>
+            <stop offset="0.2" stop-color="#efe3cc" stop-opacity="0.03"/>
+            <stop offset="0.8" stop-color="#efe3cc" stop-opacity="0.02"/>
+            <stop offset="1" stop-color="#efe3cc" stop-opacity="0.12"/>
+          </linearGradient>
+          <clipPath id="inside">
+            <path id="carafeIn" d="M160 330 C160 362 66 382 66 460 C66 526 104 554 200 554 C296 554 334 526 334 460 C334 382 240 362 240 330 Z"/>
+          </clipPath>
+          <clipPath id="coneIn">
+            <path d="M111 170 L289 170 L226 286 L174 286 Z"/>
+          </clipPath>
+        </defs>
+
+        <ellipse cx="200" cy="566" rx="150" ry="12" fill="#1a0f0a" opacity="0.7"/>
+
+        <g id="steam" fill="none" stroke="#efe3cc" stroke-width="3" stroke-linecap="round" opacity="0"></g>
+
+        <!-- carafe -->
+        <path d="M155 330 C155 362 60 380 60 460 C60 530 100 560 200 560 C300 560 340 530 340 460 C340 380 245 362 245 330 Z" fill="url(#glass)"/>
+        <g clip-path="url(#inside)">
+          <path id="water" fill="url(#brew)" d=""/>
+          <path id="crema" fill="none" stroke="#d08a58" stroke-width="2" opacity="0.7" d=""/>
+          <g id="ripples" fill="none" stroke="#e2a274" stroke-width="1.4"></g>
+        </g>
+        <g id="ticks" stroke="#efe3cc" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"></g>
+        <path id="target" d="" fill="#c8794a"/>
+        <path d="M155 330 C155 362 60 380 60 460 C60 530 100 560 200 560 C300 560 340 530 340 460 C340 380 245 362 245 330" fill="none" stroke="#efe3cc" stroke-opacity="0.55" stroke-width="3"/>
+        <path d="M84 430 C80 470 92 512 120 532" fill="none" stroke="#efe3cc" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"/>
+
+        <g id="drips" fill="#7a4022"></g>
+
+        <!-- dripper -->
+        <rect x="176" y="286" width="48" height="20" rx="3" fill="#7a3d1e"/>
+        <ellipse cx="200" cy="312" rx="78" ry="10" fill="url(#copper)"/>
+        <path d="M104 170 L296 170 L230 290 L170 290 Z" fill="url(#copper)"/>
+        <ellipse cx="200" cy="170" rx="96" ry="19" fill="#3a2015"/>
+        <g clip-path="url(#coneIn)">
+          <ellipse id="bed" cx="200" cy="200" rx="80" ry="15" fill="#4a2716"/>
+          <g id="bubbles" fill="#8a5232"></g>
+        </g>
+        <path d="M110 166 Q200 150 290 166" fill="none" stroke="#efe3cc" stroke-width="5" stroke-linecap="round" opacity="0.92"/>
+        <ellipse cx="200" cy="170" rx="96" ry="19" fill="none" stroke="#e7a77b" stroke-width="4"/>
+
+        <!-- kettle stream and spout -->
+        <path id="stream" d="" fill="none" stroke="#e8d7b6" stroke-opacity="0.85" stroke-linecap="round"/>
+        <g id="kettle">
+          <path d="M440 30 C392 34 372 96 330 92 C304 90 288 70 268 74" fill="none" stroke="#2a1a12" stroke-width="16" stroke-linecap="round"/>
+          <path d="M440 30 C392 34 372 96 330 92 C304 90 288 70 268 74" fill="none" stroke="#b9b0a2" stroke-width="10" stroke-linecap="round"/>
+          <path d="M432 28 C390 32 372 90 332 86 C306 84 290 66 272 70" fill="none" stroke="#f3eee6" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+        </g>
+      </svg>
+    </figure>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>
