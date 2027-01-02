@@ -60,6 +60,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 47 | [Hillside Door](day-47/) | [Open](https://yarooqh.github.io/creative-ui/day-47/) | A round door in a hill × a menu behind a turning knob |
 | 48 | [Melting Rebrand](day-48/) | [Open](https://yarooqh.github.io/creative-ui/day-48/) | Bakery Brand Sheet and Wallpaper Melt × a rebrand that melts down the page |
 | 49 | [One Circle](day-49/) | [Open](https://yarooqh.github.io/creative-ui/day-49/) | A simple idea taken seriously × twelve posters from one circle |
+| 50 | [Flipbook Corner](day-50/) | [Open](https://yarooqh.github.io/creative-ui/day-50/) | Thumb a pencil flipbook's corner and a runner crosses the pages |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
