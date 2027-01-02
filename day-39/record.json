@@ -1,0 +1,132 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 21,
+  "fps": 30,
+  "time": "2026-12-08T10:00:00",
+  "poster": 14.3,
+  "cursor": true,
+  "gif": {
+    "width": 560,
+    "fps": 15,
+    "colors": 96
+  },
+  "actions": [
+    {
+      "at": 2.6,
+      "move": {
+        "selector": "[data-scene=inbox] canvas",
+        "dx": 0.75,
+        "dy": 0.3
+      },
+      "over": 0.9
+    },
+    {
+      "at": 3.6,
+      "move": {
+        "selector": "[data-scene=inbox] canvas",
+        "dx": 0.3,
+        "dy": 0.25
+      },
+      "over": 0.8
+    },
+    {
+      "at": 4.5,
+      "move": {
+        "selector": "[data-scene=inbox] canvas",
+        "dx": 0.6,
+        "dy": 0.6
+      },
+      "over": 0.8
+    },
+    {
+      "at": 5.5,
+      "move": "[data-scene=inbox] button",
+      "over": 0.6
+    },
+    {
+      "at": 6.2,
+      "click": true
+    },
+    {
+      "at": 8.0,
+      "move": {
+        "selector": "[data-scene=search] canvas",
+        "dx": 0.2,
+        "dy": 0.35
+      },
+      "over": 1.0
+    },
+    {
+      "at": 9.1,
+      "move": {
+        "selector": "[data-scene=search] canvas",
+        "dx": 0.6,
+        "dy": 0.7
+      },
+      "over": 0.9
+    },
+    {
+      "at": 10.1,
+      "move": {
+        "selector": "[data-scene=search] canvas",
+        "dx": 0.85,
+        "dy": 0.35
+      },
+      "over": 0.8
+    },
+    {
+      "at": 11.0,
+      "move": "[data-scene=search] button",
+      "over": 0.6
+    },
+    {
+      "at": 11.7,
+      "click": true
+    },
+    {
+      "at": 13.2,
+      "move": {
+        "selector": "[data-scene=offline] canvas",
+        "dx": 0.55,
+        "dy": 0.75
+      },
+      "over": 1.0
+    },
+    {
+      "at": 14.2,
+      "move": {
+        "selector": "[data-scene=offline] canvas",
+        "dx": 0.25,
+        "dy": 0.85
+      },
+      "over": 0.8
+    },
+    {
+      "at": 15.1,
+      "move": {
+        "selector": "[data-scene=offline] canvas",
+        "dx": 0.8,
+        "dy": 0.5
+      },
+      "over": 0.8
+    },
+    {
+      "at": 16.0,
+      "move": "[data-scene=offline] button",
+      "over": 0.6
+    },
+    {
+      "at": 16.7,
+      "click": true
+    },
+    {
+      "at": 18.4,
+      "move": [
+        1540,
+        950
+      ],
+      "over": 1.0
+    }
+  ]
+}
