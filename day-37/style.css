@@ -1,0 +1,56 @@
+@font-face { font-family: "Rye"; src: url("./fonts/rye-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Overpass"; src: url("./fonts/overpass-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Overpass"; src: url("./fonts/overpass-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+@font-face { font-family: "Overpass"; src: url("./fonts/overpass-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-display: block; }
+
+/* Saddle tan, rust red, soot. */
+:root {
+  --soot: #1e1915;
+  --tan: #d4a970;
+  --tan-dim: #b99a74;
+  --rust: #a23a1a;
+  --display: "Rye", Georgia, serif;
+  --sans: "Overpass", system-ui, sans-serif;
+}
+html, body { min-height: 100%; background: var(--soot); }
+body { margin: 0; font-family: var(--sans); color: var(--tan); }
+
+.stage {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(16rem, 22rem) auto;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+  padding: clamp(20px, 4vh, 40px) clamp(16px, 4vw, 56px);
+}
+.intro { max-width: 22rem; }
+h1 { margin: 0; font: 400 clamp(38px, 4.2vw, 62px)/1.02 var(--display); color: var(--tan); }
+.intro p { margin: 14px 0 22px; font: 700 16px/1.5 var(--sans); color: var(--tan-dim); }
+.buttons { display: flex; gap: 10px; }
+button {
+  border: 0;
+  border-radius: 3px;
+  padding: 12px 20px 10px;
+  font: 800 14px/1 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--tan);
+  color: var(--soot);
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+button:hover { background: #e2bd88; }
+button:active { transform: translateY(1px); }
+button:focus-visible { outline: 2px solid var(--tan); outline-offset: 3px; }
+button.quiet { background: rgb(212 169 112 / 0.14); color: var(--tan); }
+button.quiet:hover { background: rgb(212 169 112 / 0.24); }
+
+.sheet { position: relative; height: calc(100vh - 2 * clamp(20px, 4vh, 40px)); aspect-ratio: 2 / 3; max-width: 100%; }
+#bill { width: 100%; height: 100%; max-width: none; cursor: pointer; touch-action: manipulation; box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.7); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .stage { grid-template-columns: 1fr; align-items: start; gap: 24px; }
+  .sheet { height: auto; width: 100%; }
+}
