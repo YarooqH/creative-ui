@@ -32,11 +32,6 @@ export async function loadDays(root = "./") {
 }
 
 // Tracks of the given pieces, in the order they first appear.
-export function tracksOf(days) {
-  const out = [];
-  for (const d of days) if (!out.includes(d.track)) out.push(d.track);
-  return out;
-}
 
 export function formatDate(iso) {
   if (!iso) return "";
