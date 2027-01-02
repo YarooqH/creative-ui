@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 52 · Descent</title>
+  <meta name="description" content="Scroll from the sea surface to the bottom of the trench. The light fades with depth, and your cursor becomes a torch that finds glowing creatures.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Descent">
+  <meta property="og:description" content="Scroll from the sea surface to the bottom of the trench. The light fades with depth, and your cursor becomes a torch that finds glowing creatures.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-52/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-52/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <header class="intro">
+    <h1>Descent</h1>
+    <p>Scroll to dive. Once the light runs out, your cursor is the torch.</p>
+  </header>
+  <aside class="gauge" id="gauge" aria-live="off">
+    <p class="depth"><span id="depth">0</span><small>m</small></p>
+    <p class="zone" id="zone">Surface</p>
+    <p class="meta"><span id="light">Light 100%</span><span id="found">Found 0 of 10</span></p>
+  </aside>
+  <div class="track" aria-hidden="true"></div>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>
