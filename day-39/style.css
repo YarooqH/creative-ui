@@ -1,0 +1,46 @@
+@font-face { font-family: "Gabarito"; src: url("./fonts/gabarito-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+@font-face { font-family: "Gabarito"; src: url("./fonts/gabarito-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Gabarito"; src: url("./fonts/gabarito-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
+@font-face { font-family: "Fragment Mono"; src: url("./fonts/fragment-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+
+/* Mint cream, cobalt, tangerine. */
+:root {
+  --mint: #effaf3;
+  --mint-2: #ddf2e5;
+  --cobalt: #1d3fbf;
+  --ink: #142a7a;
+  --tangerine: #f5831f;
+  --display: "Gabarito", system-ui, sans-serif;
+  --mono: "Fragment Mono", ui-monospace, monospace;
+}
+html, body { min-height: 100%; background: var(--mint); }
+body { margin: 0; font-family: var(--display); color: var(--ink); }
+
+.wrap { max-width: 1320px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; margin: 0 auto; padding: clamp(28px, 6vh, 72px) clamp(16px, 4vw, 48px) 48px; }
+.intro { margin-bottom: clamp(24px, 4vh, 44px); }
+h1 { margin: 0; font: 800 clamp(40px, 5vw, 72px)/0.98 var(--display); letter-spacing: -0.02em; color: var(--cobalt); }
+.intro p { margin: 14px 0 0; font: 400 15px/1.5 var(--mono); color: var(--ink); max-width: 36rem; }
+
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
+.state {
+  background: #fff;
+  border-radius: 22px;
+  padding: 14px 14px 26px;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  box-shadow: 0 1px 0 rgb(20 42 122 / 0.06), 0 18px 40px -24px rgb(20 42 122 / 0.35);
+}
+.state canvas { width: 100%; aspect-ratio: 4 / 3; height: auto; border-radius: 14px; background: var(--mint-2); max-width: none; }
+.state h2 { margin: 22px 0 0; font: 700 26px/1.1 var(--display); color: var(--ink); }
+.note { margin: 8px 0 18px; font: 400 13.5px/1.5 var(--mono); color: #3a4a7e; }
+button {
+  border: 0; border-radius: 999px; padding: 11px 20px;
+  font: 700 15px/1 var(--display); background: var(--cobalt); color: #fff;
+  cursor: pointer; transition: transform 0.15s, background 0.2s;
+}
+button:hover { background: #2a4fd6; }
+button:active { transform: scale(0.96); }
+button:focus-visible { outline: 2px solid var(--tangerine); outline-offset: 3px; }
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; max-width: 480px; }
+}
