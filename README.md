@@ -68,6 +68,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 55 | [Punched Light](day-55/) | [Open](https://yarooqh.github.io/creative-ui/day-55/) | A punched kraft card throws its headline onto the wall |
 | 56 | [Lino Press](day-56/) | [Open](https://yarooqh.github.io/creative-ui/day-56/) | Page changes as a lino print run: ink, press, peel |
 | 57 | [Wax Seal](day-57/) | [Open](https://yarooqh.github.io/creative-ui/day-57/) | Hold to pour wax, a brass seal stamps it, the wax cools to matte |
+| 58 | [Night Train](day-58/) | [Open](https://yarooqh.github.io/creative-ui/day-58/) | Scroll carries a train from day into night, one stop per chapter |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 

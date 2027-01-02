@@ -908,6 +908,22 @@
       "video": "day-57/media/day-57.mp4",
       "gif": "day-57/media/day-57.gif",
       "poster": "day-57/media/poster.jpg"
+    },
+    {
+      "day": 58,
+      "folder": "day-58",
+      "title": "Night Train",
+      "track": "Scroll",
+      "spark": "ciguleva: the Midjourney train-window set",
+      "twist": "The scroll is the journey, and each station is a chapter",
+      "build": "A pinned carriage window. Scrolling carries the train along the line: ranges, hills, cottages, poles and hedge pass at their own speeds, the day goes down through gold into night, and the train eases to a halt at five stations, the last by the sea.",
+      "technique": "Canvas 2D parallax layers from summed sines, eased distance that holds at each stop, colour keyframes for the sky, sodium lamp glows",
+      "detail": "Carriage green, moonlight and sodium orange; Six Caps + Mukta",
+      "status": "built",
+      "date": "2026-12-27",
+      "video": "day-58/media/day-58.mp4",
+      "gif": "day-58/media/day-58.gif",
+      "poster": "day-58/media/poster.jpg"
     }
   ]
 }
