@@ -65,6 +65,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 52 | [Descent](day-52/) | [Open](https://yarooqh.github.io/creative-ui/day-52/) | Scroll to the trench floor; your cursor is the torch |
 | 53 | [Marble Run Loader](day-53/) | [Open](https://yarooqh.github.io/creative-ui/day-53/) | A plywood marble run that fills as tasks finish |
 | 54 | [Flip Dive](day-54/) | [Open](https://yarooqh.github.io/creative-ui/day-54/) | Flipbook Corner and Descent × a diver who sinks with every page |
+| 55 | [Punched Light](day-55/) | [Open](https://yarooqh.github.io/creative-ui/day-55/) | A punched kraft card throws its headline onto the wall |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
