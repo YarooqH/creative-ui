@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 57 · Wax Seal</title>
+  <meta name="description" content="A hold-to-confirm button: wax pools while you hold, a brass seal stamps down, and the wax cools from glossy to matte.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wax Seal">
+  <meta property="og:description" content="A hold-to-confirm button: wax pools while you hold, a brass seal stamps down, and the wax cools from glossy to matte.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-57/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-57/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="desk">
+    <article class="letter">
+      <p class="date">The fourth of October</p>
+      <p class="greet">Dear Margot,</p>
+      <p>The plums came in early this year, so the first jar goes out with this letter. Keep it somewhere cool and open it when the evenings get long.</p>
+      <p>The kitchen still smells of them. I think of you every time I lift the lid.</p>
+      <p class="sign">Yours, always,<br>Edith</p>
+      <div class="seal">
+        <canvas id="wax" aria-hidden="true"></canvas>
+        <button type="button" id="hold" aria-describedby="state">Hold to seal</button>
+        <p class="state" id="state" aria-live="polite">Press and hold the circle to seal the letter.</p>
+        <button type="button" id="again" class="again">Write another</button>
+      </div>
+    </article>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script src="./main.js"></script>
+</body>
+</html>
