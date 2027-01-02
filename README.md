@@ -53,6 +53,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 40 | [Metamorphosis](day-40/) | [Open](https://yarooqh.github.io/creative-ui/day-40/) | The life of a butterfly × one outline morphing on scroll |
 | 41 | [Pull-Chain Dark Mode](day-41/) | [Open](https://yarooqh.github.io/creative-ui/day-41/) | A dark mode toggle × a lamp's pull chain |
 | 42 | [Erase the Dark](day-42/) | [Open](https://yarooqh.github.io/creative-ui/day-42/) | Eraser Wipe and Pull-Chain Dark Mode × rubbing out the dark to find the switch |
+| 43 | [Bakery Brand Sheet](day-43/) | [Open](https://yarooqh.github.io/creative-ui/day-43/) | A brand identity sheet × a bakery that rebrands each season |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
