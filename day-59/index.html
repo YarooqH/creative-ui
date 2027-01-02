@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Day 59 · Lantern Wishes</title>
-  <meta name="description" content="A night river under a low moon. Write a wish and a paper lantern lights, lifts and drifts upstream with the others.">
+  <title>Lantern Wishes</title>
+  <meta name="description" content="A night river under a low moon, full of paper lanterns. Tap one to read a stranger's wish, or write your own and let it go.">
+  <meta name="wish-api" content="">
   <!-- share -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lantern Wishes">
-  <meta property="og:description" content="A night river under a low moon. Write a wish and a paper lantern lights, lifts and drifts upstream with the others.">
+  <meta property="og:description" content="A night river under a low moon, full of paper lanterns. Tap one to read a stranger's wish, or write your own and let it go.">
   <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-59/">
   <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-59/media/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -23,11 +24,22 @@
   <canvas id="scene" aria-hidden="true"></canvas>
   <header class="intro">
     <h1>Lantern Wishes</h1>
-    <p>Write a wish and let it go up the river.</p>
+    <p>Tap a lantern to read its wish, or send one of your own up the river.</p>
+    <p class="count" id="count" aria-live="polite"></p>
   </header>
+  <button class="read" id="read" type="button">Read a wish</button>
+  <aside class="card" id="card" hidden aria-live="polite">
+    <p class="when" id="card-when"></p>
+    <blockquote id="card-text"></blockquote>
+    <div class="acts">
+      <button id="next" type="button">Next</button>
+      <button id="report" type="button" class="quiet">Report</button>
+      <button id="close" type="button" class="quiet">Close</button>
+    </div>
+  </aside>
   <form class="wish" id="wish" autocomplete="off">
     <label class="sr" for="text">Your wish</label>
-    <input id="text" name="text" maxlength="48" placeholder="Write a wish" required>
+    <input id="text" name="text" maxlength="60" placeholder="Write a wish" required>
     <button id="light" type="submit">Light</button>
   </form>
   <p class="note" id="note" aria-live="polite"></p>

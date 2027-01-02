@@ -23,3 +23,25 @@ html, body { margin: 0; height: 100%; background: var(--indigo); color: var(--si
 .note { position: fixed; left: 0; right: 0; bottom: calc(clamp(48px, 9vh, 90px) + 70px); margin: 0; text-align: center; font: 400 22px/1.3 "Bellefair", serif; color: #f2ecf8; opacity: 0; transition: opacity 0.6s ease; pointer-events: none; text-shadow: 0 1px 16px rgba(10, 12, 40, 0.8); }
 .note.show { opacity: 1; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.intro .count { margin-top: 10px; font-size: 14px; color: #aab3d0; }
+.read { position: fixed; top: clamp(24px, 6vh, 56px); right: clamp(20px, 5vw, 64px); border: 0; border-radius: 999px; padding: 11px 18px; background: rgba(12, 15, 50, 0.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 0 0 1px rgba(211, 218, 232, 0.2); color: #f2ecf8; font: 400 15px/1 "Be Vietnam Pro", sans-serif; cursor: pointer; }
+.read:hover { box-shadow: 0 0 0 1px var(--apricot); }
+.read:focus-visible, .card button:focus-visible { outline: 2px solid var(--apricot); outline-offset: 2px; }
+
+.card { position: fixed; left: 50%; bottom: calc(clamp(48px, 9vh, 90px) + 84px); width: min(400px, calc(100vw - 32px)); box-sizing: border-box; padding: 20px 22px 16px; border-radius: 18px; background: rgba(10, 12, 40, 0.6); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); box-shadow: 0 0 0 1px rgba(247, 168, 94, 0.28), 0 30px 80px rgba(0, 0, 0, 0.35); opacity: 0; transform: translate(-50%, 10px); transition: opacity 0.4s ease, transform 0.4s ease; }
+.card.show { opacity: 1; transform: translate(-50%, 0); }
+.card .when { margin: 0 0 10px; font-size: 13px; color: #aab3d0; }
+.card blockquote { margin: 0 0 18px; font: 400 30px/1.18 "Bellefair", serif; color: #fff4e6; text-wrap: balance; }
+.card blockquote::before { content: "\201C"; } .card blockquote::after { content: "\201D"; }
+.acts { display: flex; gap: 6px; align-items: center; }
+.acts button { border: 0; border-radius: 999px; padding: 9px 16px; background: var(--apricot); color: #1a0f2a; font: 600 14px/1 "Be Vietnam Pro", sans-serif; cursor: pointer; }
+.acts button.quiet { background: transparent; color: #d3dae8; padding: 9px 10px; }
+.acts button.quiet:hover { color: #fff; }
+.acts #close { margin-left: auto; }
+.acts button:disabled { opacity: 0.6; cursor: default; }
+
+
+@media (max-width: 720px) {
+  .read { top: calc(clamp(24px, 6vh, 56px) + 118px); right: auto; left: clamp(20px, 5vw, 64px); }
+}

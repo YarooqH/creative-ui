@@ -69,7 +69,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 56 | [Lino Press](day-56/) | [Open](https://yarooqh.github.io/creative-ui/day-56/) | Page changes as a lino print run: ink, press, peel |
 | 57 | [Wax Seal](day-57/) | [Open](https://yarooqh.github.io/creative-ui/day-57/) | Hold to pour wax, a brass seal stamps it, the wax cools to matte |
 | 58 | [Night Train](day-58/) | [Open](https://yarooqh.github.io/creative-ui/day-58/) | Scroll carries a train from day into night, one stop per chapter |
-| 59 | [Lantern Wishes](day-59/) | [Open](https://yarooqh.github.io/creative-ui/day-59/) | Write a wish and a paper lantern drifts up a moonlit river |
+| 59 | [Lantern Wishes](day-59/) | [Open](https://yarooqh.github.io/creative-ui/day-59/) | Read strangers' wishes on paper lanterns, or send one of your own up a moonlit river |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
