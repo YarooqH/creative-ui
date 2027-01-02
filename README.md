@@ -67,6 +67,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 54 | [Flip Dive](day-54/) | [Open](https://yarooqh.github.io/creative-ui/day-54/) | Flipbook Corner and Descent × a diver who sinks with every page |
 | 55 | [Punched Light](day-55/) | [Open](https://yarooqh.github.io/creative-ui/day-55/) | A punched kraft card throws its headline onto the wall |
 | 56 | [Lino Press](day-56/) | [Open](https://yarooqh.github.io/creative-ui/day-56/) | Page changes as a lino print run: ink, press, peel |
+| 57 | [Wax Seal](day-57/) | [Open](https://yarooqh.github.io/creative-ui/day-57/) | Hold to pour wax, a brass seal stamps it, the wax cools to matte |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
