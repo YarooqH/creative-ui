@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 47 · Hillside Door</title>
+  <meta name="description" content="A round green door set in a grassy hill. Turn the brass knob and it swings open onto a warm-lit menu inside.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hillside Door">
+  <meta property="og:description" content="A round green door set in a grassy hill. Turn the brass knob and it swings open onto a warm-lit menu inside.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-47/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-47/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{ "imports": { "three": "../shared/vendor/three/three.module.min.js" } }</script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="sign">
+    <h1>Under the Knoll</h1>
+    <p>A kitchen in the hill. Open from seven.</p>
+  </header>
+
+  <button class="knob" id="knob" type="button" aria-label="Turn the knob to open the door"></button>
+  <p class="hint" id="hint">Turn the knob</p>
+
+  <section class="menu" id="menu" aria-hidden="true">
+    <div class="menu-in">
+      <h2>Today</h2>
+      <h3>Morning</h3>
+      <ul>
+        <li><span>Seed loaf, salted butter</span><b>4</b></li>
+        <li><span>Field mushrooms on toast</span><b>7</b></li>
+        <li><span>Honey oat porridge</span><b>5</b></li>
+      </ul>
+      <h3>Afternoon</h3>
+      <ul>
+        <li><span>Leek and potato pie</span><b>9</b></li>
+        <li><span>Warm apple crumble</span><b>6</b></li>
+        <li><span>A pot of tea</span><b>3</b></li>
+      </ul>
+    </div>
+  </section>
+  <button class="close" id="close" type="button" tabindex="-1">Close</button>
+
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

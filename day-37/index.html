@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 37 · Frontier Bill</title>
+  <meta name="description" content="A wood-type launch bill in saddle tan, rust and soot. Run the cursor over a line and the press inks it again, slightly out of register, with fresh wood grain.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frontier Bill">
+  <meta property="og:description" content="A wood-type launch bill in saddle tan, rust and soot. Run the cursor over a line and the press inks it again, slightly out of register, with fresh wood grain.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-37/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-37/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="intro">
+      <h1>Frontier Bill</h1>
+      <p>A launch bill set in wood type. Run the cursor over a line to ink it again.</p>
+      <div class="buttons">
+        <button type="button" id="reprint">Reprint</button>
+        <button type="button" id="clean" class="quiet">Clean</button>
+      </div>
+    </header>
+    <div class="sheet">
+      <canvas id="bill" aria-hidden="true"></canvas>
+      <p class="sr" id="copy"></p>
+    </div>
+  </main>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

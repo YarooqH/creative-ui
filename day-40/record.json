@@ -1,0 +1,36 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 21,
+  "fps": 30,
+  "time": "2026-12-09T10:00:00",
+  "poster": 15.5,
+  "cursor": false,
+  "gif": {
+    "width": 560,
+    "fps": 15,
+    "colors": 96
+  },
+  "actions": [
+    {
+      "at": 2.5,
+      "scroll": 1000,
+      "over": 2.2
+    },
+    {
+      "at": 7.0,
+      "scroll": 2000,
+      "over": 2.2
+    },
+    {
+      "at": 11.5,
+      "scroll": 3000,
+      "over": 2.4
+    },
+    {
+      "at": 18.5,
+      "scroll": 0,
+      "over": 2.0
+    }
+  ]
+}

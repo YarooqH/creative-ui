@@ -1,0 +1,104 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 15.5,
+  "fps": 30,
+  "time": "2026-12-02T10:00:00",
+  "poster": 7.2,
+  "cursor": true,
+  "gif": {
+    "width": 560,
+    "fps": 12,
+    "colors": 128
+  },
+  "actions": [
+    {
+      "at": 2.6,
+      "move": {
+        "selector": "#weight",
+        "dx": 0.6,
+        "dy": 0.5
+      },
+      "over": 0.7
+    },
+    {
+      "at": 3.5,
+      "down": true
+    },
+    {
+      "at": 3.6,
+      "move": {
+        "selector": "#weight",
+        "dx": 0.1,
+        "dy": 0.5
+      },
+      "over": 0.35
+    },
+    {
+      "at": 4.1,
+      "move": {
+        "selector": "#weight",
+        "dx": 0.96,
+        "dy": 0.5
+      },
+      "over": 2.6
+    },
+    {
+      "at": 6.8,
+      "up": true
+    },
+    {
+      "at": 7.3,
+      "move": "#gold",
+      "over": 0.7
+    },
+    {
+      "at": 8.1,
+      "click": true
+    },
+    {
+      "at": 8.7,
+      "move": "#grid",
+      "over": 0.8
+    },
+    {
+      "at": 9.6,
+      "click": true
+    },
+    {
+      "at": 10.1,
+      "move": {
+        "selector": "#water",
+        "dx": 0.36,
+        "dy": 0.5
+      },
+      "over": 0.6
+    },
+    {
+      "at": 10.8,
+      "down": true
+    },
+    {
+      "at": 10.9,
+      "move": {
+        "selector": "#water",
+        "dx": 0.98,
+        "dy": 0.5
+      },
+      "over": 0.5
+    },
+    {
+      "at": 11.5,
+      "up": true
+    },
+    {
+      "at": 12.0,
+      "move": "#save",
+      "over": 0.7
+    },
+    {
+      "at": 12.8,
+      "click": true
+    }
+  ]
+}
