@@ -1,0 +1,42 @@
+@font-face { font-family: "Six Caps"; src: url("./fonts/six-caps-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Mukta"; src: url("./fonts/mukta-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Mukta"; src: url("./fonts/mukta-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+
+/* Carriage green, moonlight, sodium orange. */
+:root {
+  --green: #24493a;
+  --green-d: #163128;
+  --moon: #e3e9f0;
+  --sodium: #f4a13b;
+  --night: 0;
+}
+
+html { background: #10241d; }
+body { margin: 0; color: var(--moon); font-family: "Mukta", system-ui, sans-serif; }
+.cu-back { color: var(--moon); }
+
+.track { height: 900vh; position: relative; }
+.carriage { position: sticky; top: 0; height: 100vh; overflow: hidden; display: grid; grid-template-rows: 1fr auto; justify-items: center; box-sizing: border-box; padding: 5vh 4vw 4vh;
+  background: radial-gradient(70% 60% at 50% 0%, color-mix(in srgb, #3a6a55 calc((1 - var(--night)) * 100%), #2a3f30) 0%, transparent 70%),
+              linear-gradient(color-mix(in srgb, var(--green) calc((1 - var(--night) * 0.55) * 100%), #0c1a14), var(--green-d)); }
+
+.window { position: relative; width: min(1180px, 100%); height: 100%; min-height: 0; border-radius: 34px; padding: 16px; box-sizing: border-box;
+  background: linear-gradient(#18352a, #0f241c); box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.25), 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
+#view { width: 100%; height: 100%; max-width: none; display: block; border-radius: 22px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.3); }
+
+.sill { width: min(1180px, 100%); display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 22px 8px 0; box-sizing: border-box; }
+.stop { display: flex; align-items: flex-end; gap: 26px; transition: opacity 0.35s ease, transform 0.35s ease; }
+.stop.away { opacity: 0; transform: translateY(10px); }
+h1 { margin: 0; font: 400 clamp(72px, 13vh, 150px)/0.82 "Six Caps", sans-serif; letter-spacing: 0.02em; text-transform: uppercase; color: var(--sodium); padding-top: 0.08em; }
+.meta { padding-bottom: 6px; max-width: 34ch; }
+.time { margin: 0 0 2px; font-weight: 600; font-size: 18px; letter-spacing: 0.06em; color: var(--moon); }
+.line { margin: 0; font-size: 17px; line-height: 1.4; color: #c9d4cf; }
+.next { margin: 0 0 8px; font-weight: 600; font-size: 15px; letter-spacing: 0.04em; color: #c9d4cf; white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .carriage { padding: 3vh 3vw 9vh; }
+  .window { border-radius: 22px; padding: 10px; }
+  #view { border-radius: 14px; }
+  .sill { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .stop { gap: 14px; }
+}

@@ -1,0 +1,26 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 25,
+  "fps": 30,
+  "time": "2026-12-24T09:00:00",
+  "poster": 7.2,
+  "cursor": true,
+  "gif": { "width": 560, "fps": 15, "colors": 128 },
+  "actions": [
+    { "at": 0.3, "move": [820, 520], "over": 0.8 },
+    { "at": 1.6, "move": [1450, 260], "over": 2.2 },
+    { "at": 4.4, "move": [380, 820], "over": 2.6 },
+    { "at": 7.4, "move": [860, 480], "over": 1.2 },
+    { "at": 9.0, "click": "#words" },
+    { "at": 9.4, "type": "open late" },
+    { "at": 11.0, "click": "form button" },
+    { "at": 11.6, "move": [1380, 720], "over": 2.4 },
+    { "at": 14.6, "move": [420, 300], "over": 2.6 },
+    { "at": 17.6, "click": "#words" },
+    { "at": 18.0, "type": "hello dark" },
+    { "at": 19.6, "click": "form button" },
+    { "at": 20.2, "move": [1200, 380], "over": 2.4 },
+    { "at": 22.8, "move": [820, 560], "over": 1.8 }
+  ]
+}

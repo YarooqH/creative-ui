@@ -16,14 +16,20 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 02 | [Orbit Nav](day-02/) | [Open](https://yarooqh.github.io/creative-ui/day-02/) | The offset-path marquee × planetary orbits |
 | 03 | [Tide Footer](day-03/) | [Open](https://yarooqh.github.io/creative-ui/day-03/) | The simple, meaningful footer × an ocean tide |
 | 04 | [Halftone Weather](day-04/) | [Open](https://yarooqh.github.io/creative-ui/day-04/) | The halftone image posts × a weather radar |
+| 05 | [Sticky Recipe](day-05/) | [Open](https://yarooqh.github.io/creative-ui/day-05/) | The sticky product scroll × a cooking recipe |
 | 06 | [Dithered Snow Globe](day-06/) | [Open](https://yarooqh.github.io/creative-ui/day-06/) | The dithered Midjourney style × a snow globe |
+| 07 | [Colour Board](day-07/) | [Open](https://yarooqh.github.io/creative-ui/day-07/) | Days 1 and 4, remixed |
 | 08 | [Ember Pricing](day-08/) | [Open](https://yarooqh.github.io/creative-ui/day-08/) | The vermilion monochrome series × a pricing table |
 | 09 | [Instant Film](day-09/) | [Open](https://yarooqh.github.io/creative-ui/day-09/) | View Transitions from card to page × instant film |
 | 10 | [Field Notes](day-10/) | [Open](https://yarooqh.github.io/creative-ui/day-10/) | The clean UI blueprint × a naturalist's field journal |
 | 11 | [Stained Glass](day-11/) | [Open](https://yarooqh.github.io/creative-ui/day-11/) | The "lost in mosaic" post × a stained glass window |
+| 12 | [Radio Dial Nav](day-12/) | [Open](https://yarooqh.github.io/creative-ui/day-12/) | Text scramble effects × tuning an old radio |
+| 13 | [Murmuration](day-13/) | [Open](https://yarooqh.github.io/creative-ui/day-13/) | The procedural Three.js heroes × a flock of starlings |
+| 14 | [Flocking Recipe](day-14/) | [Open](https://yarooqh.github.io/creative-ui/day-14/) | The sticky recipe and the murmuration × a granola recipe |
 | 15 | [Film Strip](day-15/) | [Open](https://yarooqh.github.io/creative-ui/day-15/) | Horizontal scroll sections × a film editing bench |
 | 16 | [Ink in Water](day-16/) | [Open](https://yarooqh.github.io/creative-ui/day-16/) | Liquid image hover effects × ink dropped into water |
 | 17 | [Zoomable Diary](day-17/) | [Open](https://yarooqh.github.io/creative-ui/day-17/) | uiarc's zoom-for-detail data × a personal diary |
+| 18 | [Loom Loader](day-18/) | [Open](https://yarooqh.github.io/creative-ui/day-18/) | The thread texture images × a loading screen |
 | 19 | [Tree Rings](day-19/) | [Open](https://yarooqh.github.io/creative-ui/day-19/) | Big-number stat storytelling × an oak's cross-section |
 | 20 | [Constellation Mark](day-20/) | [Open](https://yarooqh.github.io/creative-ui/day-20/) | rossark's SVG motion skill × star constellations |
 | 21 | [Ink Diary](day-21/) | [Open](https://yarooqh.github.io/creative-ui/day-21/) | Ink in Water and Zoomable Diary × moods as inks |
@@ -34,6 +40,35 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 26 | [Sound Terrain](day-26/) | [Open](https://yarooqh.github.io/creative-ui/day-26/) | Procedural terrain × a music visualiser |
 | 27 | [Eclipse Clock](day-27/) | [Open](https://yarooqh.github.io/creative-ui/day-27/) | A Three.js black hole × a clock |
 | 28 | [Spell Sky](day-28/) | [Open](https://yarooqh.github.io/creative-ui/day-28/) | Spellbook Palette and Eclipse Clock × spells that change the sky |
+| 29 | [Index Board](day-29/) | [Open](https://yarooqh.github.io/creative-ui/day-29/) | The departure board and instant film pieces × an index of every piece |
+| 31 | [Monument Type](day-31/) | [Open](https://yarooqh.github.io/creative-ui/day-31/) | Giant letters on a plaza × a sundial |
+| 32 | [ASCII Darkroom](day-32/) | [Open](https://yarooqh.github.io/creative-ui/day-32/) | Photos set in type × a darkroom contact sheet |
+| 33 | [One Stroke Settings](day-33/) | [Open](https://yarooqh.github.io/creative-ui/day-33/) | One brush stroke per control × a settings card |
+| 34 | [Black-Figure Odyssey](day-34/) | [Open](https://yarooqh.github.io/creative-ui/day-34/) | A scroll story × a painted amphora |
+| 35 | [Wandering Doors](day-35/) | [Open](https://yarooqh.github.io/creative-ui/day-35/) | A fog plain of doorframes × a different sky behind each |
+| 36 | [Dream Path](day-36/) | [Open](https://yarooqh.github.io/creative-ui/day-36/) | One Stroke Settings and Wandering Doors × a painted path to walk |
+| 37 | [Frontier Bill](day-37/) | [Open](https://yarooqh.github.io/creative-ui/day-37/) | Far West wood type × a product launch bill |
+| 38 | [Eraser Wipe](day-38/) | [Open](https://yarooqh.github.io/creative-ui/day-38/) | A pencil drawing video × wireframes rubbed out to the finished page |
+| 39 | [Living Empty States](day-39/) | [Open](https://yarooqh.github.io/creative-ui/day-39/) | Small looping animations × empty states that notice you |
+| 40 | [Metamorphosis](day-40/) | [Open](https://yarooqh.github.io/creative-ui/day-40/) | The life of a butterfly × one outline morphing on scroll |
+| 41 | [Pull-Chain Dark Mode](day-41/) | [Open](https://yarooqh.github.io/creative-ui/day-41/) | A dark mode toggle × a lamp's pull chain |
+| 42 | [Erase the Dark](day-42/) | [Open](https://yarooqh.github.io/creative-ui/day-42/) | Eraser Wipe and Pull-Chain Dark Mode × rubbing out the dark to find the switch |
+| 43 | [Bakery Brand Sheet](day-43/) | [Open](https://yarooqh.github.io/creative-ui/day-43/) | A brand identity sheet × a bakery that rebrands each season |
+| 44 | [Wallpaper Melt](day-44/) | [Open](https://yarooqh.github.io/creative-ui/day-44/) | A lock screen × wallpapers that melt like warm wax |
+| 45 | [Press Studies](day-45/) | [Open](https://yarooqh.github.io/creative-ui/day-45/) | Motion prompts × six buttons with physical presses |
+| 46 | [How a Zipper Works](day-46/) | [Open](https://yarooqh.github.io/creative-ui/day-46/) | A history explainer × a diagram that zips as you scroll |
+| 47 | [Hillside Door](day-47/) | [Open](https://yarooqh.github.io/creative-ui/day-47/) | A round door in a hill × a menu behind a turning knob |
+| 48 | [Melting Rebrand](day-48/) | [Open](https://yarooqh.github.io/creative-ui/day-48/) | Bakery Brand Sheet and Wallpaper Melt × a rebrand that melts down the page |
+| 49 | [One Circle](day-49/) | [Open](https://yarooqh.github.io/creative-ui/day-49/) | A simple idea taken seriously × twelve posters from one circle |
+| 50 | [Flipbook Corner](day-50/) | [Open](https://yarooqh.github.io/creative-ui/day-50/) | Thumb a pencil flipbook's corner and a runner crosses the pages |
+| 51 | [Pour-Over Timer](day-51/) | [Open](https://yarooqh.github.io/creative-ui/day-51/) | A brew timer where the coffee in the carafe is the progress bar |
+| 52 | [Descent](day-52/) | [Open](https://yarooqh.github.io/creative-ui/day-52/) | Scroll to the trench floor; your cursor is the torch |
+| 53 | [Marble Run Loader](day-53/) | [Open](https://yarooqh.github.io/creative-ui/day-53/) | A plywood marble run that fills as tasks finish |
+| 54 | [Flip Dive](day-54/) | [Open](https://yarooqh.github.io/creative-ui/day-54/) | Flipbook Corner and Descent × a diver who sinks with every page |
+| 55 | [Punched Light](day-55/) | [Open](https://yarooqh.github.io/creative-ui/day-55/) | A punched kraft card throws its headline onto the wall |
+| 56 | [Lino Press](day-56/) | [Open](https://yarooqh.github.io/creative-ui/day-56/) | Page changes as a lino print run: ink, press, peel |
+| 57 | [Wax Seal](day-57/) | [Open](https://yarooqh.github.io/creative-ui/day-57/) | Hold to pour wax, a brass seal stamps it, the wax cools to matte |
+| 58 | [Night Train](day-58/) | [Open](https://yarooqh.github.io/creative-ui/day-58/) | Scroll carries a train from day into night, one stop per chapter |
 | 59 | [Lantern Wishes](day-59/) | [Open](https://yarooqh.github.io/creative-ui/day-59/) | Write a wish and a paper lantern drifts up a moonlit river |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)

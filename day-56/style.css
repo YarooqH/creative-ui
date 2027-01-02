@@ -1,0 +1,31 @@
+@font-face { font-family: "Kalnia"; src: url("./fonts/kalnia-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: block; }
+@font-face { font-family: "Kalnia"; src: url("./fonts/kalnia-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "Hind"; src: url("./fonts/hind-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Hind"; src: url("./fonts/hind-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: block; }
+
+/* Teal ink, kraft, tomato. */
+:root {
+  --teal: #1d6a66;
+  --kraft: #b98e5f;
+  --kraft-d: #8a6540;
+  --tomato: #e5533d;
+  --cream: #f3e6cc;
+  --display: "Kalnia", Georgia, serif;
+  --sans: "Hind", system-ui, sans-serif;
+}
+
+html, body { background: var(--kraft); }
+body { margin: 0; min-height: 100vh; overflow: hidden; font-family: var(--sans); color: #2a1d12; }
+.cu-back { color: #3a2a1a; z-index: 3; }
+
+#bed { position: fixed; inset: 0; width: 100vw; height: 100vh; max-width: none; display: block; }
+
+.nav { position: fixed; top: clamp(16px, 3vh, 30px); left: 50%; transform: translateX(-50%); z-index: 2; display: flex; gap: 8px; padding: 6px; border-radius: 999px; background: rgba(42, 29, 18, 0.12); }
+.nav button { font: 600 16px/1 var(--sans); padding: 12px 22px 10px; border-radius: 999px; border: 0; background: transparent; color: #2a1d12; cursor: pointer; transition: background .2s, color .2s; }
+.nav button:hover { background: rgba(243, 230, 204, 0.55); }
+.nav button[aria-current="page"] { background: var(--tomato); color: #1e120a; }
+.nav button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.nav.busy button { pointer-events: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+@media (max-width: 520px) { .nav button { padding: 11px 14px 9px; font-size: 15px; } }
