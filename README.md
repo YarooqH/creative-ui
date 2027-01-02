@@ -46,6 +46,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 33 | [One Stroke Settings](day-33/) | [Open](https://yarooqh.github.io/creative-ui/day-33/) | One brush stroke per control × a settings card |
 | 34 | [Black-Figure Odyssey](day-34/) | [Open](https://yarooqh.github.io/creative-ui/day-34/) | A scroll story × a painted amphora |
 | 35 | [Wandering Doors](day-35/) | [Open](https://yarooqh.github.io/creative-ui/day-35/) | A fog plain of doorframes × a different sky behind each |
+| 36 | [Dream Path](day-36/) | [Open](https://yarooqh.github.io/creative-ui/day-36/) | One Stroke Settings and Wandering Doors × a painted path to walk |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 
