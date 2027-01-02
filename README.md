@@ -24,6 +24,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 10 | [Field Notes](day-10/) | [Open](https://yarooqh.github.io/creative-ui/day-10/) | The clean UI blueprint × a naturalist's field journal |
 | 11 | [Stained Glass](day-11/) | [Open](https://yarooqh.github.io/creative-ui/day-11/) | The "lost in mosaic" post × a stained glass window |
 | 12 | [Radio Dial Nav](day-12/) | [Open](https://yarooqh.github.io/creative-ui/day-12/) | Text scramble effects × tuning an old radio |
+| 13 | [Murmuration](day-13/) | [Open](https://yarooqh.github.io/creative-ui/day-13/) | The procedural Three.js heroes × a flock of starlings |
 | 15 | [Film Strip](day-15/) | [Open](https://yarooqh.github.io/creative-ui/day-15/) | Horizontal scroll sections × a film editing bench |
 | 16 | [Ink in Water](day-16/) | [Open](https://yarooqh.github.io/creative-ui/day-16/) | Liquid image hover effects × ink dropped into water |
 | 17 | [Zoomable Diary](day-17/) | [Open](https://yarooqh.github.io/creative-ui/day-17/) | uiarc's zoom-for-detail data × a personal diary |
@@ -46,11 +47,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 
 ![Day 04, Halftone Weather](day-04/media/day-04.gif)
 
-![Day 05, Sticky Recipe](day-05/media/day-05.gif)
-
 ![Day 06, Dithered Snow Globe](day-06/media/day-06.gif)
-
-![Day 07, Colour Board](day-07/media/day-07.gif)
 
 ## Layout
 
