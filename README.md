@@ -61,6 +61,7 @@ Each piece takes a **spark** from a reference and mixes it with an unrelated **t
 | 48 | [Melting Rebrand](day-48/) | [Open](https://yarooqh.github.io/creative-ui/day-48/) | Bakery Brand Sheet and Wallpaper Melt × a rebrand that melts down the page |
 | 49 | [One Circle](day-49/) | [Open](https://yarooqh.github.io/creative-ui/day-49/) | A simple idea taken seriously × twelve posters from one circle |
 | 50 | [Flipbook Corner](day-50/) | [Open](https://yarooqh.github.io/creative-ui/day-50/) | Thumb a pencil flipbook's corner and a runner crosses the pages |
+| 51 | [Pour-Over Timer](day-51/) | [Open](https://yarooqh.github.io/creative-ui/day-51/) | A brew timer where the coffee in the carafe is the progress bar |
 
 ![Day 01, Departure Poster](day-01/media/day-01.gif)
 

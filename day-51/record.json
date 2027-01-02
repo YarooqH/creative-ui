@@ -1,0 +1,16 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "duration": 21,
+  "fps": 30,
+  "time": "2026-12-20T09:00:00",
+  "poster": 12.5,
+  "cursor": true,
+  "gif": { "width": 560, "fps": 15, "colors": 128 },
+  "actions": [
+    { "at": 0.2, "eval": "window.__brewSpeed = 12" },
+    { "at": 0.4, "move": "#go", "over": 0.8 },
+    { "at": 1.4, "click": true },
+    { "at": 2.0, "move": [1250, 900], "over": 1.2 }
+  ]
+}
