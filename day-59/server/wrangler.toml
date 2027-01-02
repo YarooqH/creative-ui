@@ -1,0 +1,13 @@
+name = "lantern-wishes"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Pages origins allowed to call the API (comma separated).
+[vars]
+ALLOWED_ORIGINS = "https://yarooqh.github.io,http://localhost:8765"
+HIDE_AFTER_REPORTS = "3"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lantern-wishes"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
