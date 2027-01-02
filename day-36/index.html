@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 36 · Dream Path</title>
+  <meta name="description" content="Paint one brush stroke across a moonlit fog plain and a small wanderer walks it, raising a door wherever the line pauses and opening each one onto a new night.">
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dream Path">
+  <meta property="og:description" content="Paint one brush stroke across a moonlit fog plain and a small wanderer walks it, raising a door wherever the line pauses and opening each one onto a new night.">
+  <meta property="og:url" content="https://yarooqh.github.io/creative-ui/day-36/">
+  <meta property="og:image" content="https://yarooqh.github.io/creative-ui/day-36/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /share -->
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{ "imports": { "three": "../shared/vendor/three/three.module.min.js" } }</script>
+</head>
+<body>
+  <canvas id="plain" aria-label="A moonlit plain. Drag to paint a path; a wanderer walks it and opens doors along the way."></canvas>
+  <header class="intro">
+    <h1>Dream Path</h1>
+    <p>Paint one stroke across the plain. Slow down where you want a door.</p>
+    <div class="buttons">
+      <button type="button" id="paint">Paint</button>
+      <button type="button" id="clear" class="quiet">Clear</button>
+    </div>
+  </header>
+  <p class="count" aria-live="polite"><span id="n">0</span> doors opened</p>
+  <a class="cu-back" href="../gallery/">All days</a>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
